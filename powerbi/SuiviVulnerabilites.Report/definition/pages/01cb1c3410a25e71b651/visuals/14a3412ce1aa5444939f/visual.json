@@ -1,0 +1,80 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.7.0/schema.json",
+  "name": "14a3412ce1aa5444939f",
+  "position": {
+    "x": 792,
+    "y": 498,
+    "z": 10000,
+    "height": 202,
+    "width": 468,
+    "tabOrder": 10000
+  },
+  "visual": {
+    "visualType": "textbox",
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "Comment lire cette page",
+                    "textStyle": {
+                      "fontSize": "12pt",
+                      "color": "#191919",
+                      "fontFamily": "Segoe UI",
+                      "fontWeight": "bold"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Chaque jour, un script Python vérifie les données avant de les publier. Un doublon ou une incohérence bloque la mise à jour.",
+                    "textStyle": {
+                      "fontSize": "10pt",
+                      "color": "#666666",
+                      "fontFamily": "Segoe UI",
+                      "fontWeight": "normal"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Les indicateurs sont calculés deux fois, en DAX et en Python. L'écart doit rester à zéro. Sinon, une formule est fausse ou le rapport n'a pas été actualisé.",
+                    "textStyle": {
+                      "fontSize": "10pt",
+                      "color": "#666666",
+                      "fontFamily": "Segoe UI",
+                      "fontWeight": "normal"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "visualContainerObjects": {
+      "visualHeader": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

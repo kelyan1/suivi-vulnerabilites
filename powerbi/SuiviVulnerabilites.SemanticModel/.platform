@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "SemanticModel",
+    "displayName": "SuiviVulnerabilites"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "b6c54c95-998e-5a75-b879-7a113d84d996"
+  }
+}

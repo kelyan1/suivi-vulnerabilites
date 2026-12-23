@@ -1,0 +1,38 @@
+/// Calendrier du 1er janvier 2026 à la date d'arrêté
+table Calendrier
+	lineageTag: 19ebf292-f347-5e6b-885b-db978849eb0c
+	dataCategory: Time
+
+	column Date
+		dataType: dateTime
+		isKey
+		formatString: dd/mm/yyyy
+		lineageTag: 33c5902e-04c5-51fa-9532-efcecd616026
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Date]
+
+	column Mois
+		dataType: dateTime
+		formatString: mmm yyyy
+		lineageTag: a9016eef-d771-567d-87d1-31cccccf1727
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Mois]
+
+	column Semaine
+		dataType: dateTime
+		formatString: dd/mm/yyyy
+		lineageTag: c490ef1f-bde5-5174-9973-be643330f1c0
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Semaine]
+
+	partition Calendrier = calculated
+		mode: import
+		source =
+				ADDCOLUMNS(
+					CALENDAR(DATE(2026, 1, 1), MAX(Historique[Date d'arrêté])),
+					"Mois", DATE(YEAR([Date]), MONTH([Date]), 1),
+					"Semaine", [Date] - WEEKDAY([Date], 2) + 1
+				)

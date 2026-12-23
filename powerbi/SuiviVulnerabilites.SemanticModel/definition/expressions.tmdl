@@ -1,0 +1,5 @@
+/// Adresse des fichiers CSV mis à jour chaque jour par GitHub Actions
+expression AdresseDonnees = "https://raw.githubusercontent.com/kelyan1/suivi-vulnerabilites/main/data/" meta [IsParameterQuery=true, Type="Text", IsParameterQueryRequired=true]
+	lineageTag: 0c7b8339-ae13-56d8-9673-26f1682b278e
+
+	annotation PBI_ResultType = Text

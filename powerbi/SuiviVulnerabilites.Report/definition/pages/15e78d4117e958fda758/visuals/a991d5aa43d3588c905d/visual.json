@@ -1,0 +1,281 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.7.0/schema.json",
+  "name": "a991d5aa43d3588c905d",
+  "position": {
+    "x": 372,
+    "y": 178,
+    "z": 10000,
+    "height": 522,
+    "width": 888,
+    "tabOrder": 10000
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Constats"
+                    }
+                  },
+                  "Property": "Score de priorité"
+                }
+              },
+              "queryRef": "Constats.Score de priorité",
+              "nativeQueryRef": "Score de priorité",
+              "displayName": "Score"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Failles"
+                    }
+                  },
+                  "Property": "CVE"
+                }
+              },
+              "queryRef": "Failles.CVE",
+              "nativeQueryRef": "CVE"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Serveurs"
+                    }
+                  },
+                  "Property": "Serveur"
+                }
+              },
+              "queryRef": "Serveurs.Serveur",
+              "nativeQueryRef": "Serveur"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Equipes"
+                    }
+                  },
+                  "Property": "Équipe"
+                }
+              },
+              "queryRef": "Equipes.Équipe",
+              "nativeQueryRef": "Équipe"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Failles"
+                    }
+                  },
+                  "Property": "CVSS"
+                }
+              },
+              "queryRef": "Failles.CVSS",
+              "nativeQueryRef": "CVSS"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Failles"
+                    }
+                  },
+                  "Property": "EPSS"
+                }
+              },
+              "queryRef": "Failles.EPSS",
+              "nativeQueryRef": "EPSS"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Constats"
+                    }
+                  },
+                  "Property": "Faille exploitée"
+                }
+              },
+              "queryRef": "Constats.Faille exploitée",
+              "nativeQueryRef": "Faille exploitée",
+              "displayName": "Exploitée"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Constats"
+                    }
+                  },
+                  "Property": "Échéance"
+                }
+              },
+              "queryRef": "Constats.Échéance",
+              "nativeQueryRef": "Échéance"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Constats"
+                    }
+                  },
+                  "Property": "Statut"
+                }
+              },
+              "queryRef": "Constats.Statut",
+              "nativeQueryRef": "Statut"
+            }
+          ]
+        }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Column": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "Constats"
+                  }
+                },
+                "Property": "Score de priorité"
+              }
+            },
+            "direction": "Descending"
+          }
+        ],
+        "isDefaultSort": false
+      }
+    },
+    "objects": {
+      "total": [
+        {
+          "properties": {
+            "totals": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Failles ouvertes, de la plus urgente à la moins urgente'"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "general": [
+        {
+          "properties": {
+            "altText": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Liste des failles ouvertes triées par score de priorité'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  },
+  "filterConfig": {
+    "filters": [
+      {
+        "name": "7cca18e78b6458fea038",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "Constats"
+              }
+            },
+            "Property": "Statut"
+          }
+        },
+        "type": "Categorical",
+        "filter": {
+          "Version": 2,
+          "From": [
+            {
+              "Name": "c",
+              "Entity": "Constats",
+              "Type": 0
+            }
+          ],
+          "Where": [
+            {
+              "Condition": {
+                "Not": {
+                  "Expression": {
+                    "In": {
+                      "Expressions": [
+                        {
+                          "Column": {
+                            "Expression": {
+                              "SourceRef": {
+                                "Source": "c"
+                              }
+                            },
+                            "Property": "Statut"
+                          }
+                        }
+                      ],
+                      "Values": [
+                        [
+                          {
+                            "Literal": {
+                              "Value": "'Corrigée'"
+                            }
+                          }
+                        ]
+                      ]
+                    }
+                  }
+                }
+              }
+            }
+          ]
+        }
+      }
+    ]
+  }
+}

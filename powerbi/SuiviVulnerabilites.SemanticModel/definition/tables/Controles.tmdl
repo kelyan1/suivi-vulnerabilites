@@ -1,0 +1,65 @@
+/// Contrôles de qualité du dernier passage
+table Controles
+	lineageTag: 3d65b6f6-2b5d-581a-9780-8ec1195bf537
+
+	column 'Date du contrôle'
+		dataType: dateTime
+		formatString: dd/mm/yyyy
+		lineageTag: 994883f1-0d72-587c-aeee-18aaafb8342f
+		summarizeBy: none
+		sourceColumn: Date du contrôle
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column Famille
+		dataType: string
+		lineageTag: 823e9c95-b54c-5c78-89cf-13066c7c444e
+		summarizeBy: none
+		sourceColumn: Famille
+
+	column 'Contrôle'
+		dataType: string
+		lineageTag: 17daaf50-7b73-57f2-9d01-381026155311
+		summarizeBy: none
+		sourceColumn: Contrôle
+
+	column Valeur
+		dataType: double
+		formatString: 0.##
+		lineageTag: c261a1b7-e4db-5ba7-8a07-3a08a04fbcde
+		summarizeBy: none
+		sourceColumn: Valeur
+
+	column 'Maximum accepté'
+		dataType: double
+		formatString: 0.##
+		lineageTag: 6a929e9f-eb80-5772-a3ce-d0f0d9c47fa3
+		summarizeBy: none
+		sourceColumn: Maximum accepté
+
+	column 'Unité'
+		dataType: string
+		lineageTag: 8ce5e1b8-2b0d-571b-ac4f-1f9e40532f55
+		summarizeBy: none
+		sourceColumn: Unité
+
+	column 'Résultat'
+		dataType: string
+		lineageTag: a0963303-fc9c-5775-b532-50a3593e7c81
+		summarizeBy: none
+		sourceColumn: Résultat
+
+	partition Controles = m
+		mode: import
+		source =
+				let
+					Fichier = Web.Contents(AdresseDonnees, [RelativePath = "controles.csv"]),
+					Lignes = Csv.Document(Fichier, [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+					Entetes = Table.PromoteHeaders(Lignes, [PromoteAllScalars = true]),
+					VidesEnNull = Table.ReplaceValue(Entetes, "", null, Replacer.ReplaceValue, Table.ColumnNames(Entetes)),
+					Types = Table.TransformColumnTypes(VidesEnNull, {{"date_controle", type date}, {"famille", type text}, {"controle", type text}, {"valeur", type number}, {"maximum", type number}, {"unite", type text}, {"resultat", type text}}, "en-US"),
+					NomsLisibles = Table.RenameColumns(Types, {{"date_controle", "Date du contrôle"}, {"famille", "Famille"}, {"controle", "Contrôle"}, {"valeur", "Valeur"}, {"maximum", "Maximum accepté"}, {"unite", "Unité"}, {"resultat", "Résultat"}})
+				in
+					NomsLisibles
+
+	annotation PBI_ResultType = Table

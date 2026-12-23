@@ -1,0 +1,18 @@
+model Model
+	culture: fr-FR
+	defaultPowerBIDataSourceVersion: powerBI_V3
+	sourceQueryCulture: fr-FR
+	dataAccessOptions
+		legacyRedirects
+		returnErrorValuesAsNull
+
+annotation __PBI_TimeIntelligenceEnabled = 0
+
+ref table Mesures
+ref table Constats
+ref table Failles
+ref table Serveurs
+ref table Equipes
+ref table Calendrier
+ref table Controles
+ref table Historique

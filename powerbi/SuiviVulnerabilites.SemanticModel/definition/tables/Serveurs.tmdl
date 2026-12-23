@@ -1,0 +1,70 @@
+/// Parc simulé de 200 serveurs
+table Serveurs
+	lineageTag: 3b9c5841-df04-5901-8681-7e969513a23e
+
+	column 'Id serveur'
+		dataType: string
+		isHidden
+		isKey
+		lineageTag: 5826c403-1448-52cd-ad0f-67dd90de905b
+		summarizeBy: none
+		sourceColumn: Id serveur
+
+	column Serveur
+		dataType: string
+		lineageTag: f2ea701f-9fbb-5e3c-9d2c-d5d825eaa14a
+		summarizeBy: none
+		sourceColumn: Serveur
+
+	column 'Id équipe'
+		dataType: string
+		isHidden
+		lineageTag: d4da5ba2-a77d-5c10-b072-430fe29b7082
+		summarizeBy: none
+		sourceColumn: Id équipe
+
+	column Environnement
+		dataType: string
+		lineageTag: 01d6cdfb-9d0f-57eb-b62a-ddb3715a8629
+		summarizeBy: none
+		sourceColumn: Environnement
+
+	column 'Système'
+		dataType: string
+		lineageTag: b0d1d59e-05e2-533d-a917-13fffecaa7b4
+		summarizeBy: none
+		sourceColumn: Système
+
+	column Logiciel
+		dataType: string
+		lineageTag: d42a9058-9cec-509c-ad83-b10e36ec8072
+		summarizeBy: none
+		sourceColumn: Logiciel
+
+	column 'Criticité'
+		dataType: int64
+		formatString: 0
+		lineageTag: 6545f00a-f197-59f3-b800-2a23d1338a26
+		summarizeBy: none
+		sourceColumn: Criticité
+
+	column 'Exposé à internet'
+		dataType: string
+		lineageTag: a5cb9ffd-4779-5485-ab54-e5542833f3a2
+		summarizeBy: none
+		sourceColumn: Exposé à internet
+
+	partition Serveurs = m
+		mode: import
+		source =
+				let
+					Fichier = Web.Contents(AdresseDonnees, [RelativePath = "serveurs.csv"]),
+					Lignes = Csv.Document(Fichier, [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+					Entetes = Table.PromoteHeaders(Lignes, [PromoteAllScalars = true]),
+					VidesEnNull = Table.ReplaceValue(Entetes, "", null, Replacer.ReplaceValue, Table.ColumnNames(Entetes)),
+					Types = Table.TransformColumnTypes(VidesEnNull, {{"id_serveur", type text}, {"serveur", type text}, {"id_equipe", type text}, {"environnement", type text}, {"systeme", type text}, {"logiciel", type text}, {"criticite", Int64.Type}, {"expose_internet", type text}}, "en-US"),
+					NomsLisibles = Table.RenameColumns(Types, {{"id_serveur", "Id serveur"}, {"serveur", "Serveur"}, {"id_equipe", "Id équipe"}, {"environnement", "Environnement"}, {"systeme", "Système"}, {"logiciel", "Logiciel"}, {"criticite", "Criticité"}, {"expose_internet", "Exposé à internet"}})
+				in
+					NomsLisibles
+
+	annotation PBI_ResultType = Table

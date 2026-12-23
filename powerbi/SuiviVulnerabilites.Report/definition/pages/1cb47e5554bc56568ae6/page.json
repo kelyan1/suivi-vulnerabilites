@@ -1,0 +1,8 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/page/2.1.0/schema.json",
+  "name": "1cb47e5554bc56568ae6",
+  "displayName": "Suivi des équipes",
+  "displayOption": "FitToPage",
+  "height": 720,
+  "width": 1280
+}

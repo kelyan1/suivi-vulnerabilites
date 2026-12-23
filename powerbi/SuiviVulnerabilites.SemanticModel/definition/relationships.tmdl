@@ -1,0 +1,20 @@
+relationship 3c952e92-cbbe-5e0a-99cd-60ace4e5b097
+	fromColumn: Serveurs.'Id équipe'
+	toColumn: Equipes.'Id équipe'
+
+relationship 62a9450d-ccc7-5948-bf50-dd5ab8bf5280
+	fromColumn: Constats.'Id serveur'
+	toColumn: Serveurs.'Id serveur'
+
+relationship 1a26b963-2d6a-5b69-a5e6-aec741b1f646
+	fromColumn: Constats.CVE
+	toColumn: Failles.CVE
+
+relationship d0a10363-fb03-5074-abe1-7e2512e83584
+	fromColumn: Constats.'Date de détection'
+	toColumn: Calendrier.Date
+
+relationship 18177226-c8fa-5b78-85b7-f776e4d992bc
+	isActive: false
+	fromColumn: Constats.'Date de correction'
+	toColumn: Calendrier.Date

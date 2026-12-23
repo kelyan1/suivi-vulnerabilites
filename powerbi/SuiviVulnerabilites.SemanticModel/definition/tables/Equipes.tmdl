@@ -1,0 +1,32 @@
+/// Équipes responsables des serveurs
+table Equipes
+	lineageTag: 960935b6-7e49-5ca7-bf06-5dc582955bbb
+
+	column 'Id équipe'
+		dataType: string
+		isHidden
+		isKey
+		lineageTag: 17ef9366-e904-5f34-93ce-dc8054dc3844
+		summarizeBy: none
+		sourceColumn: Id équipe
+
+	column 'Équipe'
+		dataType: string
+		lineageTag: 8315a8e6-2d3e-56c1-b8f4-4ddafdd148c9
+		summarizeBy: none
+		sourceColumn: Équipe
+
+	partition Equipes = m
+		mode: import
+		source =
+				let
+					Fichier = Web.Contents(AdresseDonnees, [RelativePath = "equipes.csv"]),
+					Lignes = Csv.Document(Fichier, [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+					Entetes = Table.PromoteHeaders(Lignes, [PromoteAllScalars = true]),
+					VidesEnNull = Table.ReplaceValue(Entetes, "", null, Replacer.ReplaceValue, Table.ColumnNames(Entetes)),
+					Types = Table.TransformColumnTypes(VidesEnNull, {{"id_equipe", type text}, {"equipe", type text}}, "en-US"),
+					NomsLisibles = Table.RenameColumns(Types, {{"id_equipe", "Id équipe"}, {"equipe", "Équipe"}})
+				in
+					NomsLisibles
+
+	annotation PBI_ResultType = Table

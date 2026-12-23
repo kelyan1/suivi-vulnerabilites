@@ -1,0 +1,88 @@
+/// Failles réelles : gravité NVD, exploitation CISA KEV et probabilité EPSS
+table Failles
+	lineageTag: 0e3ce54c-2024-528c-9a84-93ff9b2503d3
+
+	column CVE
+		dataType: string
+		isKey
+		lineageTag: 1a6c95d8-faa9-5bbc-9464-209e50086b9b
+		summarizeBy: none
+		sourceColumn: CVE
+
+	column 'Date de publication'
+		dataType: dateTime
+		formatString: dd/mm/yyyy
+		lineageTag: 6ff1cea7-0f8f-5a71-a1cb-40c26484e369
+		summarizeBy: none
+		sourceColumn: Date de publication
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column CVSS
+		dataType: double
+		formatString: 0.0
+		lineageTag: ed610a6b-b7bf-56ab-bc28-e8f8d1cfb0ea
+		summarizeBy: none
+		sourceColumn: CVSS
+
+	column 'Gravité'
+		dataType: string
+		lineageTag: b9c20415-05b5-5369-9d45-a24c3d34eff2
+		summarizeBy: none
+		sourceColumn: Gravité
+
+	column EPSS
+		dataType: double
+		formatString: 0.0%
+		lineageTag: 31bfd4dd-0477-51e8-9652-cff9246e883c
+		summarizeBy: none
+		sourceColumn: EPSS
+
+	column 'Date d''ajout KEV'
+		dataType: dateTime
+		formatString: dd/mm/yyyy
+		lineageTag: 4bb03e91-5ce6-576b-b9e8-d3133f0067dc
+		summarizeBy: none
+		sourceColumn: Date d'ajout KEV
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column 'Rançongiciel connu'
+		dataType: string
+		lineageTag: 058180f4-df6f-5d8f-ab9c-e740889f3b31
+		summarizeBy: none
+		sourceColumn: Rançongiciel connu
+
+	column Produits
+		dataType: string
+		lineageTag: 5dc5a2e0-dea9-545e-9aaa-72d221e05f49
+		summarizeBy: none
+		sourceColumn: Produits
+
+	column Description
+		dataType: string
+		lineageTag: 443bd6ba-1946-5f4f-a4c2-026ac590cb4d
+		summarizeBy: none
+		sourceColumn: Description
+
+	column 'Lien NVD'
+		dataType: string
+		lineageTag: ea5d5a3c-cde7-53dd-9279-e684213166da
+		dataCategory: WebUrl
+		summarizeBy: none
+		sourceColumn: Lien NVD
+
+	partition Failles = m
+		mode: import
+		source =
+				let
+					Fichier = Web.Contents(AdresseDonnees, [RelativePath = "vulnerabilites.csv"]),
+					Lignes = Csv.Document(Fichier, [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+					Entetes = Table.PromoteHeaders(Lignes, [PromoteAllScalars = true]),
+					VidesEnNull = Table.ReplaceValue(Entetes, "", null, Replacer.ReplaceValue, Table.ColumnNames(Entetes)),
+					Types = Table.TransformColumnTypes(VidesEnNull, {{"cve_id", type text}, {"date_publication", type date}, {"cvss", type number}, {"gravite", type text}, {"epss", type number}, {"date_ajout_kev", type date}, {"rancongiciel", type text}, {"produits", type text}, {"description", type text}, {"lien", type text}}, "en-US"),
+					NomsLisibles = Table.RenameColumns(Types, {{"cve_id", "CVE"}, {"date_publication", "Date de publication"}, {"cvss", "CVSS"}, {"gravite", "Gravité"}, {"epss", "EPSS"}, {"date_ajout_kev", "Date d'ajout KEV"}, {"rancongiciel", "Rançongiciel connu"}, {"produits", "Produits"}, {"description", "Description"}, {"lien", "Lien NVD"}})
+				in
+					NomsLisibles
+
+	annotation PBI_ResultType = Table

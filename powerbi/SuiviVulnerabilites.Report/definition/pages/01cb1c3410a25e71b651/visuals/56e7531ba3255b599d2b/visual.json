@@ -1,0 +1,151 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.7.0/schema.json",
+  "name": "56e7531ba3255b599d2b",
+  "position": {
+    "x": 792,
+    "y": 196,
+    "z": 9000,
+    "height": 290,
+    "width": 468,
+    "tabOrder": 9000
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Historique"
+                    }
+                  },
+                  "Property": "Date d'arrêté"
+                }
+              },
+              "queryRef": "Historique.Date d'arrêté",
+              "nativeQueryRef": "Date d'arrêté"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Historique"
+                    }
+                  },
+                  "Property": "Ouvertes (Python)"
+                }
+              },
+              "queryRef": "Historique.Ouvertes (Python)",
+              "nativeQueryRef": "Ouvertes (Python)",
+              "displayName": "Ouvertes"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Historique"
+                    }
+                  },
+                  "Property": "En retard (Python)"
+                }
+              },
+              "queryRef": "Historique.En retard (Python)",
+              "nativeQueryRef": "En retard (Python)",
+              "displayName": "En retard"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Historique"
+                    }
+                  },
+                  "Property": "Contrôles en alerte"
+                }
+              },
+              "queryRef": "Historique.Contrôles en alerte",
+              "nativeQueryRef": "Contrôles en alerte",
+              "displayName": "Alertes"
+            }
+          ]
+        }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Column": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "Historique"
+                  }
+                },
+                "Property": "Date d'arrêté"
+              }
+            },
+            "direction": "Descending"
+          }
+        ],
+        "isDefaultSort": false
+      }
+    },
+    "objects": {
+      "total": [
+        {
+          "properties": {
+            "totals": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Historique des mises à jour'"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "general": [
+        {
+          "properties": {
+            "altText": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Indicateurs enregistrés à chaque mise à jour'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

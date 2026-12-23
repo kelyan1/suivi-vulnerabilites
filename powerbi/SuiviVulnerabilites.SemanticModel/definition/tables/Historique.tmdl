@@ -1,0 +1,98 @@
+/// Indicateurs recalculés chaque jour en Python
+table Historique
+	lineageTag: c4ee9d6f-fbf9-5e72-a89b-686e32e60638
+
+	column 'Date d''arrêté'
+		dataType: dateTime
+		isKey
+		formatString: dd/mm/yyyy
+		lineageTag: d0054ce2-a6df-57fe-be98-c3bc86532078
+		summarizeBy: none
+		sourceColumn: Date d'arrêté
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column 'Ouvertes (Python)'
+		dataType: int64
+		formatString: #,0
+		lineageTag: cb64dad1-ffba-5bfd-8215-e0376ab6b098
+		summarizeBy: none
+		sourceColumn: Ouvertes (Python)
+
+	column 'En retard (Python)'
+		dataType: int64
+		formatString: #,0
+		lineageTag: c4cf1929-e086-5e69-80de-61b30d81804f
+		summarizeBy: none
+		sourceColumn: En retard (Python)
+
+	column 'Exploitées (Python)'
+		dataType: int64
+		formatString: #,0
+		lineageTag: e6ec714e-91ae-5624-86d7-5b035ff2e88e
+		summarizeBy: none
+		sourceColumn: Exploitées (Python)
+
+	column 'Prioritaires (Python)'
+		dataType: int64
+		formatString: #,0
+		lineageTag: c1168b45-3104-5fa5-88ab-b4790d800faf
+		summarizeBy: none
+		sourceColumn: Prioritaires (Python)
+
+	column 'Serveurs à traiter (Python)'
+		dataType: int64
+		formatString: #,0
+		lineageTag: 4260a876-9efb-585a-97ce-0b6f95fba4eb
+		summarizeBy: none
+		sourceColumn: Serveurs à traiter (Python)
+
+	column 'Corrigées 30 jours (Python)'
+		dataType: int64
+		formatString: #,0
+		lineageTag: 50b18983-6a89-5b64-ac59-23e7f0cb8047
+		summarizeBy: none
+		sourceColumn: Corrigées 30 jours (Python)
+
+	column 'Délai moyen (Python)'
+		dataType: double
+		formatString: 0.0
+		lineageTag: 6e8abe09-5dfc-5e37-9942-010d4a6f81e0
+		summarizeBy: none
+		sourceColumn: Délai moyen (Python)
+
+	column 'Taux de respect (Python)'
+		dataType: double
+		formatString: 0.0%
+		lineageTag: dad38990-f267-505d-8ade-8946f3dd38e9
+		summarizeBy: none
+		sourceColumn: Taux de respect (Python)
+
+	column 'Constats (Python)'
+		dataType: int64
+		formatString: #,0
+		lineageTag: 10ad2a87-104c-5541-9f7a-a7c5cc29c93a
+		summarizeBy: none
+		sourceColumn: Constats (Python)
+
+	column 'Contrôles en alerte'
+		dataType: int64
+		formatString: #,0
+		lineageTag: 4742cd1d-bb93-5f9d-ba1e-6ea58dc8f265
+		summarizeBy: none
+		sourceColumn: Contrôles en alerte
+
+	partition Historique = m
+		mode: import
+		source =
+				let
+					Fichier = Web.Contents(AdresseDonnees, [RelativePath = "historique.csv"]),
+					Lignes = Csv.Document(Fichier, [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+					Entetes = Table.PromoteHeaders(Lignes, [PromoteAllScalars = true]),
+					VidesEnNull = Table.ReplaceValue(Entetes, "", null, Replacer.ReplaceValue, Table.ColumnNames(Entetes)),
+					Types = Table.TransformColumnTypes(VidesEnNull, {{"date_arrete", type date}, {"failles_ouvertes", Int64.Type}, {"failles_en_retard", Int64.Type}, {"failles_exploitees_ouvertes", Int64.Type}, {"failles_prioritaires", Int64.Type}, {"serveurs_a_traiter", Int64.Type}, {"corrigees_30_jours", Int64.Type}, {"delai_moyen_jours", type number}, {"taux_respect", type number}, {"constats_total", Int64.Type}, {"controles_en_alerte", Int64.Type}}, "en-US"),
+					NomsLisibles = Table.RenameColumns(Types, {{"date_arrete", "Date d'arrêté"}, {"failles_ouvertes", "Ouvertes (Python)"}, {"failles_en_retard", "En retard (Python)"}, {"failles_exploitees_ouvertes", "Exploitées (Python)"}, {"failles_prioritaires", "Prioritaires (Python)"}, {"serveurs_a_traiter", "Serveurs à traiter (Python)"}, {"corrigees_30_jours", "Corrigées 30 jours (Python)"}, {"delai_moyen_jours", "Délai moyen (Python)"}, {"taux_respect", "Taux de respect (Python)"}, {"constats_total", "Constats (Python)"}, {"controles_en_alerte", "Contrôles en alerte"}})
+				in
+					NomsLisibles
+
+	annotation PBI_ResultType = Table

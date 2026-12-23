@@ -1,0 +1,201 @@
+/// Toutes les mesures du rapport, rangées par dossier
+table Mesures
+	lineageTag: 2b654ab0-c667-51f8-90ff-4d1374ed2125
+
+	/// Failles relevées sur un serveur et pas encore corrigées
+	measure 'Failles ouvertes' = CALCULATE(COUNTROWS(Constats), Constats[Statut] <> "Corrigée") + 0
+		formatString: #,0
+		displayFolder: 1. Indicateurs
+		lineageTag: 59c38e46-bb68-56dc-bc5e-9102ec2d8abe
+
+	/// Failles ouvertes dont l'échéance est dépassée
+	measure 'Failles en retard' = CALCULATE(COUNTROWS(Constats), Constats[Statut] = "En retard") + 0
+		formatString: #,0
+		displayFolder: 1. Indicateurs
+		lineageTag: d1c0dced-a0b4-545e-b849-7e15faff9a71
+
+	/// Part des failles corrigées avant leur échéance, parmi celles qui sont corrigées ou déjà en retard
+	measure 'Taux de respect des délais' =
+			VAR CorrigeesATemps =
+				CALCULATE(
+					COUNTROWS(Constats),
+					FILTER(Constats, Constats[Statut] = "Corrigée" && Constats[Date de correction] <= Constats[Échéance])
+				)
+			VAR Jugees =
+				CALCULATE(COUNTROWS(Constats), Constats[Statut] IN { "Corrigée", "En retard" })
+			RETURN
+				DIVIDE(CorrigeesATemps, Jugees)
+		formatString: 0.0%
+		displayFolder: 1. Indicateurs
+		lineageTag: 10f1e2b4-4a1c-5f00-9818-c479b304db12
+
+	/// Nombre moyen de jours entre la détection et la correction
+	measure 'Délai moyen de correction' =
+			AVERAGEX(
+				FILTER(Constats, Constats[Statut] = "Corrigée"),
+				DATEDIFF(Constats[Date de détection], Constats[Date de correction], DAY)
+			)
+		formatString: 0.0
+		displayFolder: 1. Indicateurs
+		lineageTag: b44c92aa-c5df-5acc-9c68-cd1cd5f86d99
+
+	/// Failles ouvertes présentes au catalogue CISA KEV, donc déjà utilisées par des attaquants
+	measure 'Failles exploitées ouvertes' = CALCULATE([Failles ouvertes], Constats[Faille exploitée] = "Oui")
+		formatString: #,0
+		displayFolder: 1. Indicateurs
+		lineageTag: 5c7ebca6-3773-51fd-81c3-c19e5715707e
+
+	/// Failles ouvertes dont le score de priorité atteint 60 sur 100
+	measure 'Failles prioritaires' = CALCULATE([Failles ouvertes], Constats[Priorité] = "1. Haute")
+		formatString: #,0
+		displayFolder: 1. Indicateurs
+		lineageTag: 7f90aa70-79b0-5bb7-b50b-1d4b8428e152
+
+	/// Nombre de serveurs portant au moins une faille prioritaire ouverte
+	measure 'Serveurs à traiter' =
+			CALCULATE(
+				DISTINCTCOUNT(Constats[Id serveur]),
+				Constats[Statut] <> "Corrigée",
+				Constats[Priorité] = "1. Haute"
+			) + 0
+		formatString: #,0
+		displayFolder: 1. Indicateurs
+		lineageTag: dd14220a-a49a-539a-82ca-06aa78f9737b
+
+	/// Failles corrigées pendant les 30 jours qui précèdent la date d'arrêté
+	measure 'Corrigées sur 30 jours' =
+			VAR Arrete = [Date d'arrêté]
+			RETURN
+				CALCULATE(COUNTROWS(Constats), Constats[Date de correction] > Arrete - 30) + 0
+		formatString: #,0
+		displayFolder: 1. Indicateurs
+		lineageTag: 76130267-158e-5717-9415-4646207c0563
+
+	/// Failles ouvertes à la fin de la période affichée
+	measure 'Stock ouvert à date' =
+			VAR Jour = MAX(Calendrier[Date])
+			RETURN
+				CALCULATE(
+					COUNTROWS(Constats),
+					REMOVEFILTERS(Calendrier),
+					Constats[Date de détection] <= Jour,
+					ISBLANK(Constats[Date de correction]) || Constats[Date de correction] > Jour
+				)
+		formatString: #,0
+		displayFolder: 2. Évolution
+		lineageTag: 66dbd22b-6ed2-5c64-802b-57aed8a5b8a9
+
+	/// Failles ouvertes et hors délai à la fin de la période affichée
+	measure 'Stock en retard à date' =
+			VAR Jour = MAX(Calendrier[Date])
+			RETURN
+				CALCULATE(
+					COUNTROWS(Constats),
+					REMOVEFILTERS(Calendrier),
+					Constats[Échéance] < Jour,
+					ISBLANK(Constats[Date de correction]) || Constats[Date de correction] > Jour
+				)
+		formatString: #,0
+		displayFolder: 2. Évolution
+		lineageTag: 87c5a053-ed56-59d5-8a89-db07c8fb3780
+
+	/// Failles détectées pendant la période
+	measure 'Failles détectées' = COUNTROWS(Constats)
+		formatString: #,0
+		displayFolder: 2. Évolution
+		lineageTag: b4d41979-7323-5625-a447-5a5b18196be6
+
+	/// Failles corrigées pendant la période, grâce à la relation inactive sur la date de correction
+	measure 'Failles corrigées' =
+			CALCULATE(
+				COUNTROWS(Constats),
+				USERELATIONSHIP(Constats[Date de correction], Calendrier[Date]),
+				NOT ISBLANK(Constats[Date de correction])
+			)
+		formatString: #,0
+		displayFolder: 2. Évolution
+		lineageTag: 1a9e09e9-16a8-5ce7-b975-4d2f272d2ed5
+
+	/// Part des failles ouvertes qui sont en retard
+	measure 'Part en retard' = DIVIDE([Failles en retard], [Failles ouvertes])
+		formatString: 0%
+		displayFolder: 2. Évolution
+		lineageTag: 3987af44-c4f8-5e0c-86fc-65a44ceeb600
+
+	/// Date des données affichées
+	measure 'Date d''arrêté' = MAX(Historique[Date d'arrêté])
+		formatString: dd/mm/yyyy
+		displayFolder: 3. Qualité
+		lineageTag: 6a2e4e92-d233-502e-a3ef-b3f514e8b50a
+
+	/// Part des contrôles de qualité réussis
+	measure 'Contrôles conformes' = DIVIDE(CALCULATE(COUNTROWS(Controles), Controles[Résultat] = "Conforme"), COUNTROWS(Controles))
+		formatString: 0%
+		displayFolder: 3. Qualité
+		lineageTag: 6ac533cd-0ee3-5a35-b924-77c97c80bb9d
+
+	/// Nombre de contrôles en alerte
+	measure 'Contrôles en alerte' = CALCULATE(COUNTROWS(Controles), Controles[Résultat] = "Alerte") + 0
+		formatString: 0
+		displayFolder: 3. Qualité
+		lineageTag: f8b35cd7-ff96-50da-bde9-6c63b7114a15
+
+	/// Somme des différences entre les indicateurs DAX et leur recalcul en Python. Doit valoir zéro
+	measure 'Écart avec Python' =
+			VAR Jour = CALCULATE(MAX(Historique[Date d'arrêté]), ALL(Historique))
+			VAR Python = FILTER(ALL(Historique), Historique[Date d'arrêté] = Jour)
+			RETURN
+				CALCULATE(
+					ABS([Failles ouvertes] - SUMX(Python, Historique[Ouvertes (Python)]))
+						+ ABS([Failles en retard] - SUMX(Python, Historique[En retard (Python)]))
+						+ ABS([Failles exploitées ouvertes] - SUMX(Python, Historique[Exploitées (Python)]))
+						+ ABS([Failles prioritaires] - SUMX(Python, Historique[Prioritaires (Python)]))
+						+ ABS([Serveurs à traiter] - SUMX(Python, Historique[Serveurs à traiter (Python)]))
+						+ ABS([Corrigées sur 30 jours] - SUMX(Python, Historique[Corrigées 30 jours (Python)])),
+					ALL(Constats)
+				)
+		formatString: 0
+		displayFolder: 3. Qualité
+		lineageTag: 8a66ee5a-f270-5846-97c1-db0aba97eb8d
+
+	/// Rappel de la date et de la nature des données
+	measure 'Sous-titre' = "Données arrêtées au " & FORMAT([Date d'arrêté], "dd/MM/yyyy") & ". Failles réelles (CISA, NVD, EPSS), parc et dates simulés."
+		displayFolder: 4. Textes
+		lineageTag: a9e72a91-bf45-5196-8b30-74bb9de2e716
+
+	/// Première action du mois : les failles exploitées
+	measure 'Action 1' =
+			VAR Pire = TOPN(1, VALUES(Equipes[Équipe]), [Failles exploitées ouvertes], DESC, Equipes[Équipe], ASC)
+			VAR Equipe = MAXX(Pire, Equipes[Équipe])
+			VAR Nombre = CALCULATE([Failles exploitées ouvertes], Pire)
+			RETURN
+				"1. Corriger d'abord les " & [Failles exploitées ouvertes] & " failles déjà exploitées par des attaquants. L'équipe "
+					& Equipe & " en porte " & Nombre & "."
+		displayFolder: 4. Textes
+		lineageTag: 6573ca2c-d7bd-50c8-9841-dbc8ae281217
+
+	/// Deuxième action du mois : l'équipe la plus en retard
+	measure 'Action 2' =
+			VAR Pire = TOPN(1, VALUES(Equipes[Équipe]), [Part en retard], DESC, Equipes[Équipe], ASC)
+			VAR Equipe = MAXX(Pire, Equipes[Équipe])
+			VAR Part = CALCULATE([Part en retard], Pire)
+			RETURN
+				"2. Aider l'équipe " & Equipe & " à résorber son retard. " & FORMAT(Part, "0%") & " de ses failles ouvertes ont dépassé leur échéance."
+		displayFolder: 4. Textes
+		lineageTag: df7b94da-b903-5910-93d2-1a9251d916b0
+
+	/// Troisième action du mois : les serveurs prioritaires
+	measure 'Action 3' = "3. Planifier la correction de " & [Serveurs à traiter] & " serveurs qui cumulent " & [Failles prioritaires] & " failles au score de 60 ou plus."
+		displayFolder: 4. Textes
+		lineageTag: d1dccc06-2083-58a3-9e30-53edfe75a9ee
+
+	column Vide
+		dataType: string
+		isHidden
+		lineageTag: 031b5921-cefd-589f-a7aa-5025abbc0a4e
+		summarizeBy: none
+		sourceColumn: Vide
+
+	partition Mesures = m
+		mode: import
+		source = #table(type table [Vide = text], {})
