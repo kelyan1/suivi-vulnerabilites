@@ -1,0 +1,201 @@
+id_serveur,serveur,id_equipe,environnement,systeme,logiciel,criticite,expose_internet
+SRV-001,BEL-PRO-001,E2,Production,Red Hat Enterprise Linux,PostgreSQL,4,Oui
+SRV-002,INF-PRO-002,E3,Production,Red Hat Enterprise Linux,Oracle Database,3,Non
+SRV-003,CRE-REC-003,E4,Recette,Windows Server 2019,SQL Server 2022,1,Non
+SRV-004,CNF-REC-004,E5,Recette,Windows Server 2019,Aucun,1,Non
+SRV-005,RHU-PRO-005,E6,Production,Red Hat Enterprise Linux,Apache Tomcat,2,Non
+SRV-006,PAI-PRO-006,E1,Production,Windows Server 2022,Aucun,4,Non
+SRV-007,BEL-REC-007,E2,Recette,Windows Server 2022,Aucun,1,Non
+SRV-008,INF-REC-008,E3,Recette,Windows Server 2019,SharePoint Server,1,Non
+SRV-009,CRE-PRO-009,E4,Production,Windows Server 2022,Aucun,3,Non
+SRV-010,CNF-PRO-010,E5,Production,Windows Server 2022,Aucun,2,Non
+SRV-011,RHU-REC-011,E6,Recette,Windows Server 2019,Aucun,1,Non
+SRV-012,PAI-REC-012,E1,Recette,Windows Server 2019,Aucun,1,Non
+SRV-013,BEL-REC-013,E2,Recette,Red Hat Enterprise Linux,Oracle Database,1,Non
+SRV-014,INF-PRO-014,E3,Production,Red Hat Enterprise Linux,Apache Tomcat,3,Non
+SRV-015,CRE-PRO-015,E4,Production,Windows Server 2022,SQL Server 2022,3,Oui
+SRV-016,CNF-PRO-016,E5,Production,Red Hat Enterprise Linux,Aucun,2,Non
+SRV-017,RHU-PRO-017,E6,Production,Red Hat Enterprise Linux,PostgreSQL,2,Non
+SRV-018,PAI-REC-018,E1,Recette,Windows Server 2022,SQL Server 2022,1,Non
+SRV-019,BEL-REC-019,E2,Recette,Windows Server 2022,SharePoint Server,1,Non
+SRV-020,INF-PRO-020,E3,Production,Red Hat Enterprise Linux,PostgreSQL,3,Non
+SRV-021,CRE-REC-021,E4,Recette,Windows Server 2022,SharePoint Server,1,Non
+SRV-022,CNF-PRO-022,E5,Production,Red Hat Enterprise Linux,Aucun,2,Non
+SRV-023,RHU-PRO-023,E6,Production,Red Hat Enterprise Linux,PostgreSQL,2,Oui
+SRV-024,PAI-PRO-024,E1,Production,Windows Server 2019,SharePoint Server,4,Non
+SRV-025,BEL-PRO-025,E2,Production,Red Hat Enterprise Linux,Apache Tomcat,4,Non
+SRV-026,INF-DEV-026,E3,Développement,Red Hat Enterprise Linux,Aucun,1,Non
+SRV-027,CRE-PRO-027,E4,Production,Windows Server 2019,Aucun,3,Non
+SRV-028,CNF-REC-028,E5,Recette,Windows Server 2019,SQL Server 2022,1,Non
+SRV-029,RHU-DEV-029,E6,Développement,Windows Server 2022,SharePoint Server,1,Non
+SRV-030,PAI-DEV-030,E1,Développement,Windows Server 2019,SQL Server 2022,1,Non
+SRV-031,BEL-PRO-031,E2,Production,Windows Server 2022,Aucun,4,Non
+SRV-032,INF-PRO-032,E3,Production,Red Hat Enterprise Linux,PostgreSQL,3,Non
+SRV-033,CRE-PRO-033,E4,Production,Windows Server 2022,SharePoint Server,3,Non
+SRV-034,CNF-PRO-034,E5,Production,Windows Server 2022,Aucun,2,Oui
+SRV-035,RHU-DEV-035,E6,Développement,Windows Server 2022,Aucun,1,Non
+SRV-036,PAI-PRO-036,E1,Production,Red Hat Enterprise Linux,Apache Tomcat,4,Non
+SRV-037,BEL-PRO-037,E2,Production,Red Hat Enterprise Linux,Aucun,4,Non
+SRV-038,INF-PRO-038,E3,Production,Red Hat Enterprise Linux,PostgreSQL,3,Non
+SRV-039,CRE-REC-039,E4,Recette,Windows Server 2019,Aucun,1,Non
+SRV-040,CNF-PRO-040,E5,Production,Red Hat Enterprise Linux,Apache Tomcat,2,Non
+SRV-041,RHU-PRO-041,E6,Production,Red Hat Enterprise Linux,Oracle Database,2,Non
+SRV-042,PAI-PRO-042,E1,Production,Windows Server 2019,Aucun,4,Non
+SRV-043,BEL-DEV-043,E2,Développement,Red Hat Enterprise Linux,Apache Tomcat,1,Non
+SRV-044,INF-DEV-044,E3,Développement,Red Hat Enterprise Linux,PostgreSQL,1,Non
+SRV-045,CRE-REC-045,E4,Recette,Windows Server 2022,SharePoint Server,1,Non
+SRV-046,CNF-PRO-046,E5,Production,Windows Server 2022,SharePoint Server,2,Oui
+SRV-047,RHU-PRO-047,E6,Production,Red Hat Enterprise Linux,Oracle Database,2,Non
+SRV-048,PAI-REC-048,E1,Recette,Red Hat Enterprise Linux,Apache Tomcat,1,Non
+SRV-049,BEL-DEV-049,E2,Développement,Windows Server 2022,Aucun,1,Non
+SRV-050,INF-REC-050,E3,Recette,Windows Server 2022,Aucun,1,Non
+SRV-051,CRE-PRO-051,E4,Production,Red Hat Enterprise Linux,PostgreSQL,3,Non
+SRV-052,CNF-DEV-052,E5,Développement,Red Hat Enterprise Linux,Aucun,1,Non
+SRV-053,RHU-PRO-053,E6,Production,Red Hat Enterprise Linux,PostgreSQL,2,Non
+SRV-054,PAI-PRO-054,E1,Production,Windows Server 2022,SharePoint Server,4,Non
+SRV-055,BEL-PRO-055,E2,Production,Windows Server 2022,Aucun,4,Oui
+SRV-056,INF-PRO-056,E3,Production,Red Hat Enterprise Linux,Apache Tomcat,3,Non
+SRV-057,CRE-PRO-057,E4,Production,Red Hat Enterprise Linux,PostgreSQL,3,Non
+SRV-058,CNF-DEV-058,E5,Développement,Windows Server 2022,Aucun,1,Non
+SRV-059,RHU-DEV-059,E6,Développement,Windows Server 2019,Aucun,1,Non
+SRV-060,PAI-DEV-060,E1,Développement,Red Hat Enterprise Linux,Apache Tomcat,1,Non
+SRV-061,BEL-PRO-061,E2,Production,Windows Server 2019,Aucun,4,Oui
+SRV-062,INF-PRO-062,E3,Production,Windows Server 2022,SQL Server 2022,3,Non
+SRV-063,CRE-PRO-063,E4,Production,Red Hat Enterprise Linux,PostgreSQL,3,Non
+SRV-064,CNF-DEV-064,E5,Développement,Windows Server 2022,SQL Server 2022,1,Non
+SRV-065,RHU-PRO-065,E6,Production,Red Hat Enterprise Linux,Apache Tomcat,2,Non
+SRV-066,PAI-DEV-066,E1,Développement,Red Hat Enterprise Linux,PostgreSQL,1,Non
+SRV-067,BEL-PRO-067,E2,Production,Red Hat Enterprise Linux,Oracle Database,4,Non
+SRV-068,INF-PRO-068,E3,Production,Windows Server 2022,SharePoint Server,3,Non
+SRV-069,CRE-REC-069,E4,Recette,Windows Server 2022,SharePoint Server,1,Non
+SRV-070,CNF-PRO-070,E5,Production,Windows Server 2019,Aucun,2,Oui
+SRV-071,RHU-PRO-071,E6,Production,Red Hat Enterprise Linux,PostgreSQL,2,Non
+SRV-072,PAI-PRO-072,E1,Production,Red Hat Enterprise Linux,Apache Tomcat,4,Non
+SRV-073,BEL-PRO-073,E2,Production,Red Hat Enterprise Linux,Oracle Database,4,Oui
+SRV-074,INF-DEV-074,E3,Développement,Windows Server 2019,SharePoint Server,1,Non
+SRV-075,CRE-REC-075,E4,Recette,Windows Server 2019,SharePoint Server,1,Non
+SRV-076,CNF-REC-076,E5,Recette,Red Hat Enterprise Linux,Apache Tomcat,1,Non
+SRV-077,RHU-PRO-077,E6,Production,Windows Server 2019,SQL Server 2022,2,Non
+SRV-078,PAI-REC-078,E1,Recette,Windows Server 2019,SQL Server 2022,1,Non
+SRV-079,BEL-PRO-079,E2,Production,Windows Server 2019,SQL Server 2022,4,Oui
+SRV-080,INF-DEV-080,E3,Développement,Windows Server 2019,Aucun,1,Non
+SRV-081,CRE-PRO-081,E4,Production,Windows Server 2022,SharePoint Server,3,Non
+SRV-082,CNF-PRO-082,E5,Production,Red Hat Enterprise Linux,Oracle Database,2,Non
+SRV-083,RHU-PRO-083,E6,Production,Windows Server 2022,Aucun,2,Non
+SRV-084,PAI-PRO-084,E1,Production,Red Hat Enterprise Linux,Oracle Database,4,Non
+SRV-085,BEL-REC-085,E2,Recette,Windows Server 2022,SharePoint Server,1,Non
+SRV-086,INF-REC-086,E3,Recette,Windows Server 2022,SQL Server 2022,1,Non
+SRV-087,CRE-REC-087,E4,Recette,Red Hat Enterprise Linux,Aucun,1,Non
+SRV-088,CNF-PRO-088,E5,Production,Windows Server 2019,SharePoint Server,2,Oui
+SRV-089,RHU-REC-089,E6,Recette,Windows Server 2022,Aucun,1,Non
+SRV-090,PAI-PRO-090,E1,Production,Windows Server 2022,SQL Server 2022,4,Non
+SRV-091,BEL-PRO-091,E2,Production,Red Hat Enterprise Linux,PostgreSQL,4,Oui
+SRV-092,INF-PRO-092,E3,Production,Windows Server 2022,SQL Server 2022,3,Non
+SRV-093,CRE-PRO-093,E4,Production,Windows Server 2022,SharePoint Server,3,Non
+SRV-094,CNF-PRO-094,E5,Production,Windows Server 2022,SharePoint Server,2,Non
+SRV-095,RHU-REC-095,E6,Recette,Windows Server 2019,Aucun,1,Non
+SRV-096,PAI-PRO-096,E1,Production,Windows Server 2019,Aucun,4,Non
+SRV-097,BEL-PRO-097,E2,Production,Red Hat Enterprise Linux,Apache Tomcat,4,Non
+SRV-098,INF-REC-098,E3,Recette,Red Hat Enterprise Linux,Oracle Database,1,Non
+SRV-099,CRE-PRO-099,E4,Production,Red Hat Enterprise Linux,Aucun,3,Non
+SRV-100,CNF-REC-100,E5,Recette,Windows Server 2022,SharePoint Server,1,Non
+SRV-101,RHU-DEV-101,E6,Développement,Red Hat Enterprise Linux,PostgreSQL,1,Non
+SRV-102,PAI-PRO-102,E1,Production,Windows Server 2022,SQL Server 2022,4,Non
+SRV-103,BEL-PRO-103,E2,Production,Windows Server 2022,Aucun,4,Oui
+SRV-104,INF-DEV-104,E3,Développement,Red Hat Enterprise Linux,Oracle Database,1,Non
+SRV-105,CRE-PRO-105,E4,Production,Windows Server 2022,SQL Server 2022,3,Non
+SRV-106,CNF-PRO-106,E5,Production,Windows Server 2022,Aucun,2,Non
+SRV-107,RHU-PRO-107,E6,Production,Windows Server 2019,Aucun,2,Non
+SRV-108,PAI-PRO-108,E1,Production,Windows Server 2022,SharePoint Server,4,Non
+SRV-109,BEL-PRO-109,E2,Production,Red Hat Enterprise Linux,Apache Tomcat,4,Non
+SRV-110,INF-PRO-110,E3,Production,Red Hat Enterprise Linux,Oracle Database,3,Non
+SRV-111,CRE-PRO-111,E4,Production,Red Hat Enterprise Linux,PostgreSQL,3,Non
+SRV-112,CNF-DEV-112,E5,Développement,Red Hat Enterprise Linux,Aucun,1,Non
+SRV-113,RHU-PRO-113,E6,Production,Windows Server 2019,SQL Server 2022,2,Non
+SRV-114,PAI-PRO-114,E1,Production,Windows Server 2019,SharePoint Server,4,Non
+SRV-115,BEL-REC-115,E2,Recette,Windows Server 2019,Aucun,1,Non
+SRV-116,INF-DEV-116,E3,Développement,Windows Server 2022,Aucun,1,Non
+SRV-117,CRE-PRO-117,E4,Production,Windows Server 2022,Aucun,3,Non
+SRV-118,CNF-PRO-118,E5,Production,Red Hat Enterprise Linux,Apache Tomcat,2,Non
+SRV-119,RHU-PRO-119,E6,Production,Red Hat Enterprise Linux,Apache Tomcat,2,Non
+SRV-120,PAI-PRO-120,E1,Production,Windows Server 2019,SharePoint Server,4,Non
+SRV-121,BEL-REC-121,E2,Recette,Red Hat Enterprise Linux,PostgreSQL,1,Non
+SRV-122,INF-DEV-122,E3,Développement,Red Hat Enterprise Linux,Aucun,1,Non
+SRV-123,CRE-PRO-123,E4,Production,Windows Server 2022,Aucun,3,Non
+SRV-124,CNF-PRO-124,E5,Production,Red Hat Enterprise Linux,Apache Tomcat,2,Non
+SRV-125,RHU-PRO-125,E6,Production,Red Hat Enterprise Linux,Apache Tomcat,2,Non
+SRV-126,PAI-PRO-126,E1,Production,Windows Server 2019,Aucun,4,Non
+SRV-127,BEL-REC-127,E2,Recette,Windows Server 2022,SQL Server 2022,1,Non
+SRV-128,INF-PRO-128,E3,Production,Windows Server 2022,SQL Server 2022,3,Non
+SRV-129,CRE-PRO-129,E4,Production,Windows Server 2022,SQL Server 2022,3,Non
+SRV-130,CNF-PRO-130,E5,Production,Windows Server 2019,Aucun,2,Oui
+SRV-131,RHU-PRO-131,E6,Production,Windows Server 2019,SQL Server 2022,2,Non
+SRV-132,PAI-DEV-132,E1,Développement,Red Hat Enterprise Linux,Apache Tomcat,1,Non
+SRV-133,BEL-PRO-133,E2,Production,Windows Server 2022,Aucun,4,Oui
+SRV-134,INF-PRO-134,E3,Production,Windows Server 2019,Aucun,3,Non
+SRV-135,CRE-PRO-135,E4,Production,Windows Server 2019,SQL Server 2022,3,Non
+SRV-136,CNF-REC-136,E5,Recette,Red Hat Enterprise Linux,PostgreSQL,1,Non
+SRV-137,RHU-REC-137,E6,Recette,Windows Server 2022,Aucun,1,Non
+SRV-138,PAI-REC-138,E1,Recette,Windows Server 2019,Aucun,1,Non
+SRV-139,BEL-DEV-139,E2,Développement,Windows Server 2019,Aucun,1,Non
+SRV-140,INF-PRO-140,E3,Production,Windows Server 2022,Aucun,3,Non
+SRV-141,CRE-PRO-141,E4,Production,Windows Server 2022,Aucun,3,Non
+SRV-142,CNF-REC-142,E5,Recette,Red Hat Enterprise Linux,Apache Tomcat,1,Non
+SRV-143,RHU-REC-143,E6,Recette,Red Hat Enterprise Linux,Oracle Database,1,Non
+SRV-144,PAI-DEV-144,E1,Développement,Red Hat Enterprise Linux,PostgreSQL,1,Non
+SRV-145,BEL-PRO-145,E2,Production,Windows Server 2022,Aucun,4,Oui
+SRV-146,INF-PRO-146,E3,Production,Windows Server 2022,SQL Server 2022,3,Non
+SRV-147,CRE-PRO-147,E4,Production,Windows Server 2022,SQL Server 2022,3,Non
+SRV-148,CNF-PRO-148,E5,Production,Windows Server 2019,SQL Server 2022,2,Non
+SRV-149,RHU-PRO-149,E6,Production,Windows Server 2022,SQL Server 2022,2,Non
+SRV-150,PAI-PRO-150,E1,Production,Windows Server 2022,Aucun,4,Non
+SRV-151,BEL-PRO-151,E2,Production,Red Hat Enterprise Linux,PostgreSQL,4,Non
+SRV-152,INF-PRO-152,E3,Production,Windows Server 2022,SQL Server 2022,3,Non
+SRV-153,CRE-PRO-153,E4,Production,Red Hat Enterprise Linux,PostgreSQL,3,Non
+SRV-154,CNF-REC-154,E5,Recette,Red Hat Enterprise Linux,Aucun,1,Non
+SRV-155,RHU-DEV-155,E6,Développement,Red Hat Enterprise Linux,Oracle Database,1,Non
+SRV-156,PAI-PRO-156,E1,Production,Red Hat Enterprise Linux,Apache Tomcat,4,Non
+SRV-157,BEL-PRO-157,E2,Production,Windows Server 2019,SharePoint Server,4,Non
+SRV-158,INF-REC-158,E3,Recette,Red Hat Enterprise Linux,Aucun,1,Non
+SRV-159,CRE-PRO-159,E4,Production,Red Hat Enterprise Linux,Oracle Database,3,Non
+SRV-160,CNF-PRO-160,E5,Production,Red Hat Enterprise Linux,Aucun,2,Non
+SRV-161,RHU-DEV-161,E6,Développement,Windows Server 2022,Aucun,1,Non
+SRV-162,PAI-PRO-162,E1,Production,Windows Server 2022,SQL Server 2022,4,Oui
+SRV-163,BEL-PRO-163,E2,Production,Windows Server 2022,SQL Server 2022,4,Oui
+SRV-164,INF-REC-164,E3,Recette,Red Hat Enterprise Linux,Oracle Database,1,Non
+SRV-165,CRE-REC-165,E4,Recette,Windows Server 2019,SQL Server 2022,1,Non
+SRV-166,CNF-REC-166,E5,Recette,Windows Server 2022,Aucun,1,Non
+SRV-167,RHU-PRO-167,E6,Production,Windows Server 2019,Aucun,2,Non
+SRV-168,PAI-PRO-168,E1,Production,Windows Server 2022,SQL Server 2022,4,Non
+SRV-169,BEL-PRO-169,E2,Production,Red Hat Enterprise Linux,Apache Tomcat,4,Non
+SRV-170,INF-PRO-170,E3,Production,Red Hat Enterprise Linux,Apache Tomcat,3,Non
+SRV-171,CRE-REC-171,E4,Recette,Windows Server 2022,Aucun,1,Non
+SRV-172,CNF-PRO-172,E5,Production,Red Hat Enterprise Linux,Apache Tomcat,2,Non
+SRV-173,RHU-PRO-173,E6,Production,Red Hat Enterprise Linux,Apache Tomcat,2,Non
+SRV-174,PAI-PRO-174,E1,Production,Windows Server 2019,SQL Server 2022,4,Non
+SRV-175,BEL-DEV-175,E2,Développement,Red Hat Enterprise Linux,Oracle Database,1,Non
+SRV-176,INF-REC-176,E3,Recette,Red Hat Enterprise Linux,PostgreSQL,1,Non
+SRV-177,CRE-PRO-177,E4,Production,Windows Server 2022,Aucun,3,Non
+SRV-178,CNF-PRO-178,E5,Production,Red Hat Enterprise Linux,Apache Tomcat,2,Non
+SRV-179,RHU-REC-179,E6,Recette,Windows Server 2019,Aucun,1,Non
+SRV-180,PAI-DEV-180,E1,Développement,Windows Server 2022,SQL Server 2022,1,Non
+SRV-181,BEL-PRO-181,E2,Production,Red Hat Enterprise Linux,Aucun,4,Oui
+SRV-182,INF-PRO-182,E3,Production,Windows Server 2019,Aucun,3,Non
+SRV-183,CRE-PRO-183,E4,Production,Red Hat Enterprise Linux,PostgreSQL,3,Non
+SRV-184,CNF-PRO-184,E5,Production,Red Hat Enterprise Linux,Oracle Database,2,Non
+SRV-185,RHU-REC-185,E6,Recette,Windows Server 2022,Aucun,1,Non
+SRV-186,PAI-PRO-186,E1,Production,Windows Server 2022,SharePoint Server,4,Non
+SRV-187,BEL-DEV-187,E2,Développement,Red Hat Enterprise Linux,PostgreSQL,1,Non
+SRV-188,INF-REC-188,E3,Recette,Windows Server 2019,SQL Server 2022,1,Non
+SRV-189,CRE-PRO-189,E4,Production,Red Hat Enterprise Linux,Oracle Database,3,Non
+SRV-190,CNF-DEV-190,E5,Développement,Red Hat Enterprise Linux,Apache Tomcat,1,Non
+SRV-191,RHU-PRO-191,E6,Production,Windows Server 2022,SQL Server 2022,2,Non
+SRV-192,PAI-PRO-192,E1,Production,Red Hat Enterprise Linux,Oracle Database,4,Oui
+SRV-193,BEL-PRO-193,E2,Production,Red Hat Enterprise Linux,Apache Tomcat,4,Oui
+SRV-194,INF-PRO-194,E3,Production,Red Hat Enterprise Linux,Oracle Database,3,Non
+SRV-195,CRE-PRO-195,E4,Production,Windows Server 2022,Aucun,3,Non
+SRV-196,CNF-PRO-196,E5,Production,Red Hat Enterprise Linux,Apache Tomcat,2,Oui
+SRV-197,RHU-PRO-197,E6,Production,Windows Server 2022,SharePoint Server,2,Non
+SRV-198,PAI-PRO-198,E1,Production,Windows Server 2022,SharePoint Server,4,Non
+SRV-199,BEL-REC-199,E2,Recette,Windows Server 2022,SQL Server 2022,1,Non
+SRV-200,INF-REC-200,E3,Recette,Windows Server 2022,Aucun,1,Non
