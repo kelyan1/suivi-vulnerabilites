@@ -377,7 +377,9 @@ CVE-2026-116699,2026-11-10,2026-12-03,6.5,Windows Server 2019;Windows Server 202
 CVE-2026-116700,2026-11-10,2026-12-02,6.6,Windows Server 2019;Windows Server 2022,Heap-based buffer overflow in Windows Telephony Service allows an authorized attacker to elevate privileges with a physical attack.
 CVE-2026-116706,2026-11-10,2026-12-01,7.5,Windows Server 2019;Windows Server 2022,Use after free in Windows Link Layer Topology Discovery Protocol allows an unauthorized attacker to execute code over an adjacent network.
 CVE-2026-116707,2026-11-10,2026-12-01,7.0,Windows Server 2019;Windows Server 2022,Use after free in Windows Link Layer Topology Discovery Protocol allows an authorized attacker to elevate privileges locally.
+CVE-2026-116709,2026-12-08,2026-12-23,7.5,Windows Server 2019;Windows Server 2022,Use after free in Windows Hyper-V allows an authorized attacker to execute code locally.
 CVE-2026-116710,2026-11-10,2026-12-01,8.1,Windows Server 2019;Windows Server 2022,Heap-based buffer overflow in Windows Message Queuing allows an unauthorized attacker to execute code over a network.
+CVE-2026-116711,2026-12-08,2026-12-23,8.2,Windows Server 2019;Windows Server 2022,Use after free in Windows Hyper-V allows an authorized attacker to execute code locally.
 CVE-2026-116713,2026-12-08,2026-12-22,7.2,Windows Server 2019;Windows Server 2022,Null pointer dereference in Windows Hyper-V allows an authorized attacker to elevate privileges locally.
 CVE-2026-116714,2026-11-10,2026-12-01,7.8,Windows Server 2022,Incorrect authorization in Windows AppX Deployment Service allows an authorized attacker to elevate privileges locally.
 CVE-2026-116928,2026-11-10,2026-12-01,9.8,Windows Server 2019;Windows Server 2022,Out-of-bounds write in Microsoft Windows Search Component allows an unauthorized attacker to execute code over a network.
@@ -426,6 +428,7 @@ CVE-2026-118117,2026-11-10,2026-12-01,8.0,SQL Server 2022,Improper neutralizatio
 CVE-2026-118118,2026-11-10,2026-12-01,8.0,SQL Server 2022,Improper neutralization of special elements used in an sql command ('sql injection') in SQL Server allows an authorized attacker to elevate privileges over a network.
 CVE-2026-118119,2026-11-10,2026-12-01,8.0,SQL Server 2022,Improper neutralization of special elements used in an sql command ('sql injection') in SQL Server allows an authorized attacker to elevate privileges over a network.
 CVE-2026-118120,2026-11-10,2026-12-02,8.8,SQL Server 2022,Improper neutralization of special elements used in an sql command ('sql injection') in SQL Server allows an authorized attacker to elevate privileges over a network.
+CVE-2026-118121,2026-12-08,2026-12-23,7.5,Windows Server 2019;Windows Server 2022,Use after free in Windows Hyper-V allows an authorized attacker to elevate privileges locally.
 CVE-2026-118123,2026-11-10,2026-12-02,7.0,Windows Server 2019;Windows Server 2022,Concurrent execution using shared resource with improper synchronization ('race condition') in Windows Point-to-Point Protocol over Ethernet (PPPoE) allows an authorized attacker to elevate privileges
 CVE-2026-118124,2026-11-10,2026-12-03,7.0,Windows Server 2019;Windows Server 2022,Out-of-bounds read in Windows Internet Connection Sharing (ICS) allows an authorized attacker to elevate privileges locally.
 CVE-2026-118125,2026-11-10,2026-12-03,7.0,Windows Server 2019;Windows Server 2022,Use after free in Windows Message Queuing allows an authorized attacker to elevate privileges locally.
@@ -464,6 +467,7 @@ CVE-2026-118278,2026-11-10,2026-12-04,8.8,Windows Server 2019;Windows Server 202
 CVE-2026-118279,2026-11-10,2026-12-04,8.8,Windows Server 2019;Windows Server 2022,Heap-based buffer overflow in Windows Advanced Rasterization Platform allows an authorized attacker to elevate privileges locally.
 CVE-2026-118280,2026-11-10,2026-12-04,7.8,Windows Server 2019;Windows Server 2022,Heap-based buffer overflow in Windows Advanced Rasterization Platform allows an authorized attacker to elevate privileges locally.
 CVE-2026-118283,2026-11-10,2026-12-04,8.8,Windows Server 2019;Windows Server 2022,Stack-based buffer overflow in Windows Advanced Rasterization Platform allows an authorized attacker to elevate privileges locally.
+CVE-2026-118284,2026-12-08,2026-12-23,7.5,Windows Server 2019;Windows Server 2022,Use after free in Windows Hyper-V allows an authorized attacker to execute code locally.
 CVE-2026-11861,2026-08-20,2026-11-05,8.1,Red Hat Enterprise Linux,"A flaw was found in FreeIPA. When a trust relationship is configured between FreeIPA and Active Directory, Active Directory users can bypass authentication for FreeIPA services, including the portal, "
 CVE-2026-118735,2026-11-10,2026-12-08,8.8,Windows Server 2019;Windows Server 2022,Weak authentication in Active Directory Domain Services allows an authorized attacker to elevate privileges over a network.
 CVE-2026-118736,2026-11-10,2026-12-02,5.5,Windows Server 2019;Windows Server 2022,Improper access control in Windows Network File System allows an authorized attacker to disclose information locally.
@@ -971,6 +975,7 @@ CVE-2026-125158,2026-12-08,2026-12-14,5.3,SharePoint Server,Server-side request 
 CVE-2026-12528,2026-06-17,2026-11-25,5.4,Red Hat Enterprise Linux,A flaw was found in 389 Directory Server in the __aclp__normalize_acltxt() function of aclparse.c. A malformed ACI (Access Control Instruction) string can trigger heap-buffer-overflow writes and reads
 CVE-2026-125458,2026-12-08,2026-12-18,7.0,Windows Server 2019;Windows Server 2022,Use after free in Windows NetBIOS allows an authorized attacker to elevate privileges locally.
 CVE-2026-125459,2026-12-08,2026-12-22,5.4,Windows Server 2019;Windows Server 2022,Product ui does not warn user of unsafe actions in Windows Mark of the Web (MOTW) allows an unauthorized attacker to bypass a security feature over a network.
+CVE-2026-125464,2026-12-08,2026-12-23,8.1,Windows Server 2019;Windows Server 2022,Heap-based buffer overflow in Windows Performance Counters allows an unauthorized attacker to execute code over a network.
 CVE-2026-125467,2026-12-08,2026-12-22,6.6,Windows Server 2019;Windows Server 2022,Stack-based buffer overflow in Windows EAPHost Service allows an authorized attacker to elevate privileges with a physical attack.
 CVE-2026-125471,2026-12-08,2026-12-15,7.8,Windows Server 2019;Windows Server 2022,Heap-based buffer overflow in Windows Management Instrumentation allows an authorized attacker to elevate privileges locally.
 CVE-2026-125473,2026-12-08,2026-12-15,7.8,Windows Server 2019;Windows Server 2022,Untrusted pointer dereference in Microsoft Windows Search Component allows an authorized attacker to elevate privileges locally.
@@ -1003,9 +1008,12 @@ CVE-2026-125528,2026-12-08,2026-12-22,6.5,Windows Server 2019;Windows Server 202
 CVE-2026-125529,2026-12-08,2026-12-22,7.8,Windows Server 2019;Windows Server 2022,Heap-based buffer overflow in Windows Management Instrumentation allows an authorized attacker to elevate privileges locally.
 CVE-2026-125532,2026-12-08,2026-12-22,7.0,Windows Server 2019;Windows Server 2022,Concurrent execution using shared resource with improper synchronization ('race condition') in Windows User Manager Service allows an authorized attacker to elevate privileges locally.
 CVE-2026-125534,2026-12-08,2026-12-17,7.8,Windows Server 2019;Windows Server 2022,Use after free in Windows NetBIOS allows an authorized attacker to elevate privileges locally.
+CVE-2026-125537,2026-12-08,2026-12-23,5.5,Windows Server 2019;Windows Server 2022,Out-of-bounds read in Windows HTTP.sys allows an authorized attacker to disclose information locally.
+CVE-2026-125539,2026-12-08,2026-12-23,7.8,Windows Server 2019;Windows Server 2022,Use of uninitialized resource in Windows Cloud Files Mini Filter Driver allows an authorized attacker to elevate privileges locally.
 CVE-2026-125540,2026-12-08,2026-12-22,6.8,Windows Server 2019;Windows Server 2022,Heap-based buffer overflow in Windows Shell allows an unauthorized attacker to elevate privileges with a physical attack.
 CVE-2026-125541,2026-12-08,2026-12-17,7.8,Windows Server 2019;Windows Server 2022,Use after free in Windows NetBIOS allows an authorized attacker to elevate privileges locally.
 CVE-2026-125543,2026-12-08,2026-12-22,5.5,Windows Server 2019;Windows Server 2022,Out-of-bounds read in Windows Universal Disk Format File System Driver (UDFS) allows an authorized attacker to disclose information locally.
+CVE-2026-125547,2026-12-08,2026-12-23,7.8,Windows Server 2019;Windows Server 2022,Heap-based buffer overflow in Windows Management Instrumentation allows an authorized attacker to elevate privileges locally.
 CVE-2026-125548,2026-12-08,2026-12-22,8.1,Windows Server 2019;Windows Server 2022,Use after free in Windows Point of Service allows an unauthorized attacker to execute code over a network.
 CVE-2026-125550,2026-12-08,2026-12-17,7.8,Windows Server 2019;Windows Server 2022,Use after free in Windows NetBIOS allows an authorized attacker to elevate privileges locally.
 CVE-2026-125553,2026-12-08,2026-12-22,7.8,Windows Server 2019;Windows Server 2022,Heap-based buffer overflow in Windows NTFS allows an authorized attacker to execute code locally.
@@ -1036,7 +1044,10 @@ CVE-2026-125602,2026-12-08,2026-12-22,8.1,Windows Server 2019;Windows Server 202
 CVE-2026-125605,2026-12-08,2026-12-22,8.2,Windows Server 2019;Windows Server 2022,Off-by-one error in Windows Hyper-V allows an authorized attacker to execute code locally.
 CVE-2026-125608,2026-12-08,2026-12-22,7.8,Windows Server 2019;Windows Server 2022,Out-of-bounds write in Windows Graphics Kernel allows an authorized attacker to elevate privileges locally.
 CVE-2026-125609,2026-12-08,2026-12-22,7.2,Windows Server 2019;Windows Server 2022,Use after free in Windows Hyper-V allows an authorized attacker to execute code locally.
+CVE-2026-125610,2026-12-08,2026-12-23,7.5,Windows Server 2019;Windows Server 2022,Use after free in Windows Hyper-V allows an authorized attacker to elevate privileges locally.
+CVE-2026-125611,2026-12-08,2026-12-23,7.0,Windows Server 2019;Windows Server 2022,Use after free in Windows Hyper-V allows an authorized attacker to elevate privileges locally.
 CVE-2026-12610,2026-06-30,2026-11-24,6.4,Red Hat Enterprise Linux,"A flaw was found in sssd. When authenticating with a YubiKey, the SSSD PAM responder can crash due to a use-after-free vulnerability, where a memory pointer is incorrectly handled. A local attacker co"
+CVE-2026-126507,2026-12-08,2026-12-23,7.5,Windows Server 2022,Concurrent execution using shared resource with improper synchronization ('race condition') in Windows Hyper-V allows an authorized attacker to execute code locally.
 CVE-2026-126511,2026-12-08,2026-12-23,7.0,Windows Server 2019;Windows Server 2022,Heap-based buffer overflow in Windows Workstation Service allows an authorized attacker to elevate privileges locally.
 CVE-2026-126512,2026-12-08,2026-12-23,5.5,Windows Server 2019;Windows Server 2022,Buffer over-read in Windows Overlay Filter allows an authorized attacker to disclose information locally.
 CVE-2026-126516,2026-12-08,2026-12-23,8.8,Windows Server 2019;Windows Server 2022,Heap-based buffer overflow in Microsoft Graphics Component allows an unauthorized attacker to execute code over a network.
@@ -1045,7 +1056,22 @@ CVE-2026-126523,2026-12-08,2026-12-14,4.8,SharePoint Server,Improper neutralizat
 CVE-2026-126524,2026-12-08,2026-12-14,6.5,SharePoint Server,Incorrect authorization in Microsoft Office SharePoint allows an authorized attacker to disclose information over a network.
 CVE-2026-126527,2026-12-08,2026-12-14,6.5,SharePoint Server,Incorrect authorization in Microsoft Office SharePoint allows an authorized attacker to disclose information over a network.
 CVE-2026-126528,2026-12-08,2026-12-14,8.8,SharePoint Server,Improper control of generation of code ('code injection') in Microsoft Office SharePoint allows an authorized attacker to execute code over a network.
+CVE-2026-126530,2026-12-08,2026-12-23,7.8,Windows Server 2019;Windows Server 2022,Heap-based buffer overflow in Windows Smart Card allows an authorized attacker to execute code locally.
+CVE-2026-126531,2026-12-08,2026-12-23,5.5,Windows Server 2019;Windows Server 2022,Incorrect permission assignment for critical resource in Windows Projected File System allows an authorized attacker to bypass a security feature locally.
+CVE-2026-126532,2026-12-08,2026-12-23,7.0,Windows Server 2019;Windows Server 2022,Null pointer dereference in Windows Overlay Filter allows an authorized attacker to elevate privileges locally.
 CVE-2026-12725,2026-06-22,2026-11-24,5.9,Red Hat Enterprise Linux,"A heap-based buffer overflow was found in dnsmasq. When DNSSEC validation and query logging are both enabled, logging of DS or DNSKEY replies containing unsupported algorithm or digest types can cause"
+CVE-2026-127936,2026-12-08,2026-12-23,7.8,Windows Server 2019;Windows Server 2022,Untrusted pointer dereference in Windows NTFS allows an authorized attacker to elevate privileges locally.
+CVE-2026-127945,2026-12-08,2026-12-23,6.0,Windows Server 2019;Windows Server 2022,Uncontrolled resource consumption in Windows Hyper-V allows an authorized attacker to deny service locally.
+CVE-2026-127949,2026-12-08,2026-12-23,7.8,Windows Server 2019;Windows Server 2022,Heap-based buffer overflow in Windows Fax Service allows an authorized attacker to elevate privileges locally.
+CVE-2026-127950,2026-12-08,2026-12-23,6.7,Windows Server 2019;Windows Server 2022,Heap-based buffer overflow in Windows NTFS allows an authorized attacker to elevate privileges locally.
+CVE-2026-127951,2026-12-08,2026-12-23,7.8,Windows Server 2019;Windows Server 2022,Improper authorization in Windows Process State Manager allows an authorized attacker to elevate privileges locally.
+CVE-2026-127952,2026-12-08,2026-12-23,5.5,Windows Server 2019;Windows Server 2022,Improper authorization in Windows Connected User Experiences and Telemetry allows an authorized attacker to disclose information locally.
+CVE-2026-127953,2026-12-08,2026-12-23,7.8,Windows Server 2019;Windows Server 2022,Heap-based buffer overflow in Windows iSCSI allows an authorized attacker to elevate privileges locally.
+CVE-2026-127954,2026-12-08,2026-12-23,7.8,Windows Server 2019;Windows Server 2022,Untrusted pointer dereference in Windows NTFS allows an unauthorized attacker to elevate privileges locally.
+CVE-2026-127956,2026-12-08,2026-12-23,7.8,Windows Server 2019;Windows Server 2022,Use after free in Windows TCP/IP allows an authorized attacker to elevate privileges locally.
+CVE-2026-127961,2026-12-08,2026-12-23,8.8,Windows Server 2019;Windows Server 2022,Heap-based buffer overflow in Windows SMB Client allows an unauthorized attacker to elevate privileges over a network.
+CVE-2026-127963,2026-12-08,2026-12-23,7.4,Windows Server 2019;Windows Server 2022,Out-of-bounds write in Windows Failover Cluster allows an authorized attacker to elevate privileges over an adjacent network.
+CVE-2026-127964,2026-12-08,2026-12-23,7.3,Windows Server 2019;Windows Server 2022,Heap-based buffer overflow in Windows Private Character Editor allows an authorized attacker to elevate privileges locally.
 CVE-2026-127967,2026-12-08,2026-12-22,5.5,Windows Server 2019;Windows Server 2022,Use of uninitialized resource in Windows Wi-Fi Direct Services Connection Manager allows an authorized attacker to disclose information locally.
 CVE-2026-127968,2026-12-08,2026-12-22,7.8,Windows Server 2019;Windows Server 2022,Use after free in Windows Routing and Remote Access Service (RRAS) allows an authorized attacker to elevate privileges locally.
 CVE-2026-127969,2026-12-08,2026-12-22,5.3,Windows Server 2022,Concurrent execution using shared resource with improper synchronization ('race condition') in Windows Hyper-V allows an authorized attacker to deny service locally.
@@ -1053,14 +1079,24 @@ CVE-2026-127971,2026-12-08,2026-12-22,7.0,Windows Server 2019;Windows Server 202
 CVE-2026-127972,2026-12-08,2026-12-22,7.0,Windows Server 2019;Windows Server 2022,Use after free in Windows Kernel allows an authorized attacker to elevate privileges locally.
 CVE-2026-127973,2026-12-08,2026-12-22,7.5,Windows Server 2019;Windows Server 2022,Out-of-bounds read in Windows Internet Information Services allows an unauthorized attacker to deny service over a network.
 CVE-2026-127980,2026-12-08,2026-12-22,8.0,Windows Server 2019;Windows Server 2022,Heap-based buffer overflow in Windows NFC Class Extension allows an authorized attacker to elevate privileges over an adjacent network.
+CVE-2026-127984,2026-12-08,2026-12-23,8.8,Windows Server 2019;Windows Server 2022,Access of resource using incompatible type ('type confusion') in Windows Remote Desktop Services allows an authorized attacker to elevate privileges over a network.
+CVE-2026-127986,2026-12-08,2026-12-23,7.8,Windows Server 2019;Windows Server 2022,Incorrect type conversion or cast in Windows Management Instrumentation allows an authorized attacker to elevate privileges locally.
+CVE-2026-127989,2026-12-08,2026-12-23,6.3,Windows Server 2019;Windows Server 2022,Use after free in Windows Device Association Service allows an authorized attacker to elevate privileges with a physical attack.
+CVE-2026-127992,2026-12-08,2026-12-23,7.0,Windows Server 2019;Windows Server 2022,Out-of-bounds write in Windows Fax and Scan Service allows an authorized attacker to elevate privileges locally.
+CVE-2026-127993,2026-12-08,2026-12-23,7.8,Windows Server 2019;Windows Server 2022,Use after free in Internet Explorer allows an authorized attacker to elevate privileges locally.
 CVE-2026-128002,2026-12-08,2026-12-22,5.9,Windows Server 2019;Windows Server 2022,Incorrect conversion between numeric types in Windows Internet Information Services allows an unauthorized attacker to deny service over a network.
 CVE-2026-128005,2026-12-08,2026-12-22,8.1,Windows Server 2019;Windows Server 2022,Concurrent execution using shared resource with improper synchronization ('race condition') in Windows Network File System allows an unauthorized attacker to execute code over a network.
+CVE-2026-128007,2026-12-08,2026-12-23,5.3,Windows Server 2019;Windows Server 2022,Use of uninitialized resource in Windows SMB Client allows an unauthorized attacker to disclose information over a network.
+CVE-2026-128008,2026-12-08,2026-12-23,9.8,Windows Server 2019;Windows Server 2022,Out-of-bounds read in Windows Internet Information Services allows an unauthorized attacker to execute code over a network.
+CVE-2026-128142,2026-12-08,2026-12-23,9.8,Windows Server 2019;Windows Server 2022,Heap-based buffer overflow in Windows Internet Information Services allows an unauthorized attacker to execute code over a network.
+CVE-2026-128149,2026-12-08,2026-12-23,8.8,Windows Server 2019;Windows Server 2022,Heap-based buffer overflow in Windows Storage Spaces Controller allows an unauthorized attacker to execute code over a network.
 CVE-2026-128150,2026-12-08,2026-12-21,4.6,Windows Server 2019;Windows Server 2022,Untrusted pointer dereference in Windows Storage Spaces Controller allows an unauthorized attacker to disclose information with a physical attack.
 CVE-2026-128151,2026-12-08,2026-12-21,7.8,Windows Server 2019;Windows Server 2022,Heap-based buffer overflow in Windows Telephony Service allows an authorized attacker to elevate privileges locally.
 CVE-2026-128153,2026-12-08,2026-12-21,7.8,Windows Server 2019;Windows Server 2022,Out-of-bounds read in Windows Projected File System allows an authorized attacker to elevate privileges locally.
 CVE-2026-128155,2026-12-08,2026-12-21,7.0,Windows Server 2019;Windows Server 2022,Use of uninitialized resource in Windows Routing and Remote Access Service (RRAS) allows an authorized attacker to elevate privileges locally.
 CVE-2026-128157,2026-12-08,2026-12-21,5.3,Windows Server 2019;Windows Server 2022,Use of uninitialized resource in Windows Remote Desktop allows an unauthorized attacker to disclose information over a network.
 CVE-2026-128160,2026-12-08,2026-12-21,8.0,Windows Server 2019;Windows Server 2022,Incorrect authorization in Windows Remote Assistance allows an authorized attacker to bypass a security feature over a network.
+CVE-2026-128163,2026-12-08,2026-12-23,7.0,Windows Server 2019;Windows Server 2022,Time-of-check time-of-use (toctou) race condition in Windows Encrypting File System (EFS) allows an authorized attacker to elevate privileges locally.
 CVE-2026-128164,2026-12-08,2026-12-21,7.1,Windows Server 2019;Windows Server 2022,Incorrect authorization in Windows Remote Assistance allows an authorized attacker to bypass a security feature over a network.
 CVE-2026-128167,2026-12-08,2026-12-21,5.9,Windows Server 2019;Windows Server 2022,Uncontrolled resource consumption in Windows DHCP Server allows an unauthorized attacker to deny service over a network.
 CVE-2026-128168,2026-12-08,2026-12-21,7.8,Windows Server 2022,Out-of-bounds read in Windows Configuration Manager allows an authorized attacker to elevate privileges locally.
@@ -1118,6 +1154,8 @@ CVE-2026-12892,2026-06-23,2026-11-24,4.4,Red Hat Enterprise Linux,"A flaw was fo
 CVE-2026-129192,2026-12-08,2026-12-23,8.1,Windows Server 2019;Windows Server 2022,Heap-based buffer overflow in Line Printer Daemon Service (LPD) allows an unauthorized attacker to execute code over a network.
 CVE-2026-129195,2026-12-08,2026-12-23,6.7,Windows Server 2019;Windows Server 2022,Improper authorization in Windows Connected User Experiences and Telemetry allows an authorized attacker to elevate privileges locally.
 CVE-2026-129197,2026-12-08,2026-12-23,7.5,Windows Server 2019;Windows Server 2022,No cwe for this issue in Windows Hyper-V allows an authorized attacker to execute code locally.
+CVE-2026-129199,2026-12-08,2026-12-23,7.5,Windows Server 2019;Windows Server 2022,Use after free in Windows Hyper-V allows an authorized attacker to elevate privileges locally.
+CVE-2026-129200,2026-12-08,2026-12-23,8.8,Windows Server 2019;Windows Server 2022,Untrusted pointer dereference in Windows CNG Key Isolation Service allows an authorized attacker to elevate privileges locally.
 CVE-2026-129201,2026-12-08,2026-12-14,5.4,SharePoint Server,Improper neutralization of input during web page generation ('cross-site scripting') in Microsoft Office SharePoint allows an authorized attacker to perform spoofing over a network.
 CVE-2026-129202,2026-12-08,2026-12-14,7.6,SharePoint Server,Improper neutralization of input during web page generation ('cross-site scripting') in Microsoft Office SharePoint allows an authorized attacker to perform spoofing over a network.
 CVE-2026-129203,2026-12-08,2026-12-14,8.8,SharePoint Server,Deserialization of untrusted data in Microsoft Office SharePoint allows an authorized attacker to execute code over a network.
@@ -1148,6 +1186,15 @@ CVE-2026-130298,2026-12-08,2026-12-23,7.6,Windows Server 2019;Windows Server 202
 CVE-2026-13097,2026-08-20,2026-11-23,8.7,Red Hat Enterprise Linux,A privilege escalation flaw was found in FreeIPA. The uniqueness constraint enforced on Kerberos principal name attributes in the 389-ds directory server does not properly account for equivalent repre
 CVE-2026-131670,2026-12-08,2026-12-23,7.5,Windows Server 2022,Heap-based buffer overflow in Windows Graphics Kernel allows an authorized attacker to elevate privileges locally.
 CVE-2026-131672,2026-12-08,2026-12-23,7.0,Windows Server 2019;Windows Server 2022,Use after free in Windows Resilient File System (ReFS) Deduplication Service allows an authorized attacker to elevate privileges locally.
+CVE-2026-131673,2026-12-08,2026-12-23,7.0,Windows Server 2019;Windows Server 2022,Use after free in Quality Windows Audio/Video Experience (QWAVE) service allows an authorized attacker to elevate privileges locally.
+CVE-2026-131674,2026-12-08,2026-12-23,5.5,Windows Server 2019;Windows Server 2022,Access of resource using incompatible type ('type confusion') in Windows Credential Manager allows an authorized attacker to disclose information locally.
+CVE-2026-131675,2026-12-08,2026-12-23,6.6,Windows Server 2022,Heap-based buffer overflow in Windows USB Driver allows an authorized attacker to elevate privileges with a physical attack.
+CVE-2026-131677,2026-12-08,2026-12-23,5.5,Windows Server 2019;Windows Server 2022,Buffer over-read in Windows WLAN Auto Config Service allows an authorized attacker to disclose information locally.
+CVE-2026-131679,2026-12-08,2026-12-23,7.8,Windows Server 2019;Windows Server 2022,Improper access control in Windows Print Spooler Components allows an authorized attacker to elevate privileges locally.
+CVE-2026-131681,2026-12-08,2026-12-23,7.0,Windows Server 2019;Windows Server 2022,Use after free in Quality Windows Audio/Video Experience (QWAVE) service allows an authorized attacker to elevate privileges locally.
+CVE-2026-131682,2026-12-08,2026-12-23,4.7,Windows Server 2019;Windows Server 2022,Improper input validation in Windows PowerShell allows an authorized attacker to bypass a security feature locally.
+CVE-2026-131683,2026-12-08,2026-12-23,7.8,Windows Server 2019;Windows Server 2022,Use after free in Windows Print Spooler Components allows an authorized attacker to elevate privileges locally.
+CVE-2026-132563,2026-12-08,2026-12-23,7.0,Windows Server 2019;Windows Server 2022,Use after free in Windows Quality of Service (QoS) Packet Scheduler allows an authorized attacker to elevate privileges locally.
 CVE-2026-133372,2026-12-08,2026-12-17,7.2,SharePoint Server,Deserialization of untrusted data in Microsoft Office SharePoint allows an authorized attacker to execute code over a network.
 CVE-2026-133380,2026-12-08,2026-12-17,8.8,SQL Server 2022,Improper privilege management in SQL Server allows an authorized attacker to elevate privileges over a network.
 CVE-2026-133381,2026-12-08,2026-12-17,9.9,SQL Server 2022,Heap-based buffer overflow in SQL Server allows an authorized attacker to execute code over a network.
@@ -1181,6 +1228,10 @@ CVE-2026-134099,2026-12-08,2026-12-23,4.9,SQL Server 2022,Buffer over-read in SQ
 CVE-2026-134100,2026-12-08,2026-12-23,8.8,SQL Server 2022,Heap-based buffer overflow in SQL Server allows an authorized attacker to execute code over a network.
 CVE-2026-134101,2026-12-08,2026-12-23,6.5,SQL Server 2022,Improper authorization in SQL Server allows an authorized attacker to disclose information over a network.
 CVE-2026-134102,2026-12-08,2026-12-23,8.8,SQL Server 2022,Heap-based buffer overflow in SQL Server allows an authorized attacker to elevate privileges over a network.
+CVE-2026-134103,2026-12-08,2026-12-24,8.8,SQL Server 2022,Heap-based buffer overflow in SQL Server allows an authorized attacker to execute code over a network.
+CVE-2026-134104,2026-12-08,2026-12-24,6.5,SQL Server 2022,Use of uninitialized resource in SQL Server allows an authorized attacker to disclose information over a network.
+CVE-2026-134105,2026-12-08,2026-12-24,7.8,SQL Server 2022,Deserialization of untrusted data in SQL Server allows an authorized attacker to elevate privileges locally.
+CVE-2026-134107,2026-12-08,2026-12-24,8.8,SQL Server 2022,Use after free in SQL Server allows an authorized attacker to execute code over a network.
 CVE-2026-134111,2026-12-08,2026-12-17,6.5,SQL Server 2022,Exposure of sensitive information to an unauthorized actor in Azure SQL Database allows an authorized attacker to disclose information over a network.
 CVE-2026-134155,2026-12-08,2026-12-22,5.5,Windows Server 2019;Windows Server 2022,Out-of-bounds read in Windows Remote Access Connection Manager allows an authorized attacker to disclose information locally.
 CVE-2026-134156,2026-12-08,2026-12-22,5.3,Windows Server 2019;Windows Server 2022,Concurrent execution using shared resource with improper synchronization ('race condition') in Windows Remote Desktop Services allows an authorized attacker to deny service over a network.
@@ -1192,6 +1243,9 @@ CVE-2026-135303,2026-12-08,2026-12-22,7.0,Windows Server 2019;Windows Server 202
 CVE-2026-135304,2026-12-08,2026-12-22,7.8,Windows Server 2019;Windows Server 2022,Heap-based buffer overflow in Windows iSCSI allows an authorized attacker to elevate privileges locally.
 CVE-2026-135305,2026-12-08,2026-12-22,7.8,Windows Server 2019;Windows Server 2022,Use after free in Windows Fax and Scan Service allows an authorized attacker to elevate privileges locally.
 CVE-2026-135306,2026-12-08,2026-12-22,7.8,Windows Server 2019;Windows Server 2022,Access of resource using incompatible type ('type confusion') in Windows iSCSI allows an authorized attacker to elevate privileges locally.
+CVE-2026-135307,2026-12-08,2026-12-23,5.5,Windows Server 2019,Out-of-bounds read in Windows Work Folders allows an authorized attacker to disclose information locally.
+CVE-2026-135308,2026-12-08,2026-12-23,7.8,Windows Server 2019;Windows Server 2022,Heap-based buffer overflow in Windows Kernel allows an authorized attacker to elevate privileges locally.
+CVE-2026-135309,2026-12-08,2026-12-23,7.5,Windows Server 2019;Windows Server 2022,Out-of-bounds read in Windows Fax and Scan Service allows an unauthorized attacker to deny service over a network.
 CVE-2026-135313,2026-12-08,2026-12-22,7.5,Windows Server 2019;Windows Server 2022,Out-of-bounds read in Windows Message Queuing allows an unauthorized attacker to deny service over a network.
 CVE-2026-135314,2026-12-08,2026-12-22,8.8,Windows Server 2019;Windows Server 2022,Untrusted pointer dereference in Windows Storage Spaces Controller allows an unauthorized attacker to execute code over a network.
 CVE-2026-135317,2026-12-08,2026-12-22,5.9,Windows Server 2019;Windows Server 2022,Use of uninitialized resource in Remote Desktop Client allows an unauthorized attacker to disclose information over a network.
@@ -1216,7 +1270,48 @@ CVE-2026-13757,2026-06-29,2026-11-24,6.2,Red Hat Enterprise Linux,A flaw was fou
 CVE-2026-141571,2026-12-08,2026-12-16,8.8,SharePoint Server,Deserialization of untrusted data in Microsoft Office SharePoint allows an authorized attacker to execute code over a network.
 CVE-2026-141572,2026-12-08,2026-12-16,8.8,SharePoint Server,Authentication bypass using an alternate path or channel in Microsoft Office SharePoint allows an authorized attacker to elevate privileges over a network.
 CVE-2026-141573,2026-12-08,2026-12-18,4.8,SharePoint Server,Improper neutralization of input during web page generation ('cross-site scripting') in Microsoft Office Project allows an authorized attacker to perform spoofing over a network.
+CVE-2026-142670,2026-12-08,2026-12-24,7.5,Windows Server 2019;Windows Server 2022,Use after free in Windows SMB Client allows an unauthorized attacker to deny service over a network.
+CVE-2026-142671,2026-12-08,2026-12-24,7.8,Windows Server 2019;Windows Server 2022,Use after free in Windows Universal Disk Format File System Driver (UDFS) allows an authorized attacker to elevate privileges locally.
+CVE-2026-142672,2026-12-08,2026-12-24,7.0,Windows Server 2019;Windows Server 2022,Use after free in Windows NetBIOS allows an authorized attacker to elevate privileges locally.
+CVE-2026-142673,2026-12-08,2026-12-24,6.8,Windows Server 2019;Windows Server 2022,Heap-based buffer overflow in Windows Fast FAT Driver allows an unauthorized attacker to execute code with a physical attack.
+CVE-2026-142675,2026-12-08,2026-12-24,7.0,Windows Server 2019;Windows Server 2022,Use after free in Windows Kernel allows an authorized attacker to elevate privileges locally.
+CVE-2026-142676,2026-12-08,2026-12-24,7.0,Windows Server 2019;Windows Server 2022,Use after free in Windows Bind Filter Driver allows an authorized attacker to elevate privileges locally.
+CVE-2026-142677,2026-12-08,2026-12-24,5.5,Windows Server 2019;Windows Server 2022,Use of uninitialized resource in Windows Portable Device MTP Driver allows an authorized attacker to disclose information locally.
+CVE-2026-142678,2026-12-08,2026-12-24,7.0,Windows Server 2019;Windows Server 2022,Double free in Windows Defender Firewall Service allows an authorized attacker to elevate privileges locally.
 CVE-2026-142679,2026-12-08,2026-12-21,7.8,Windows Server 2019;Windows Server 2022,Heap-based buffer overflow in Windows Print Spooler Components allows an authorized attacker to elevate privileges locally.
+CVE-2026-142680,2026-12-08,2026-12-24,7.0,Windows Server 2019;Windows Server 2022,Heap-based buffer overflow in Windows Private Character Editor allows an authorized attacker to elevate privileges locally.
+CVE-2026-142681,2026-12-08,2026-12-24,7.0,Windows Server 2019;Windows Server 2022,Use after free in Windows Print Spooler Components allows an authorized attacker to elevate privileges locally.
+CVE-2026-142712,2026-12-08,2026-12-24,8.8,Windows Server 2019;Windows Server 2022,Heap-based buffer overflow in Windows Failover Cluster allows an unauthorized attacker to execute code over a network.
+CVE-2026-142714,2026-12-08,2026-12-24,7.0,Windows Server 2019;Windows Server 2022,Use after free in Windows Cryptographic Services allows an authorized attacker to elevate privileges locally.
+CVE-2026-142715,2026-12-08,2026-12-24,6.8,Windows Server 2019;Windows Server 2022,Heap-based buffer overflow in Windows Universal Disk Format File System Driver (UDFS) allows an unauthorized attacker to execute code with a physical attack.
+CVE-2026-142716,2026-12-08,2026-12-24,7.5,Windows Server 2022,Improper access control in Windows HTTP Protocol Stack allows an unauthorized attacker to deny service over a network.
+CVE-2026-142717,2026-12-08,2026-12-24,4.6,Windows Server 2019;Windows Server 2022,Out-of-bounds read in Windows Universal Disk Format File System Driver (UDFS) allows an unauthorized attacker to disclose information with a physical attack.
+CVE-2026-142718,2026-12-08,2026-12-24,7.0,Windows Server 2019;Windows Server 2022,Use after free in Windows NetBIOS allows an authorized attacker to elevate privileges locally.
+CVE-2026-142720,2026-12-08,2026-12-24,3.3,Windows Server 2019;Windows Server 2022,Improper access control in Windows Workstation Service allows an authorized attacker to bypass a security feature locally.
+CVE-2026-142721,2026-12-08,2026-12-24,7.0,Windows Server 2019;Windows Server 2022,Concurrent execution using shared resource with improper synchronization ('race condition') in Windows Cloud Files Mini Filter Driver allows an authorized attacker to elevate privileges locally.
+CVE-2026-142722,2026-12-08,2026-12-24,7.8,Windows Server 2019;Windows Server 2022,Use after free in Windows TPM allows an authorized attacker to elevate privileges locally.
+CVE-2026-142724,2026-12-08,2026-12-24,7.0,Windows Server 2019;Windows Server 2022,Use after free in Windows exFAT File System allows an authorized attacker to elevate privileges locally.
+CVE-2026-142725,2026-12-08,2026-12-24,6.5,Windows Server 2019;Windows Server 2022,Out-of-bounds read in Windows SMB Server allows an authorized attacker to disclose information over a network.
+CVE-2026-142726,2026-12-08,2026-12-24,7.0,Windows Server 2019;Windows Server 2022,Use after free in Windows Active Directory allows an authorized attacker to elevate privileges locally.
+CVE-2026-142727,2026-12-08,2026-12-24,7.5,Windows Server 2019;Windows Server 2022,Use after free in Windows DHCP Server allows an unauthorized attacker to execute code over a network.
+CVE-2026-142728,2026-12-08,2026-12-24,7.0,Windows Server 2019;Windows Server 2022,Use after free in Windows Fast FAT Driver allows an authorized attacker to elevate privileges locally.
+CVE-2026-142729,2026-12-08,2026-12-24,6.8,Windows Server 2019;Windows Server 2022,Out-of-bounds read in Windows Fast FAT Driver allows an unauthorized attacker to elevate privileges with a physical attack.
+CVE-2026-142730,2026-12-08,2026-12-24,8.8,Windows Server 2019;Windows Server 2022,Heap-based buffer overflow in Microsoft Windows Codecs Library allows an unauthorized attacker to execute code over a network.
+CVE-2026-142731,2026-12-08,2026-12-24,7.8,Windows Server 2019;Windows Server 2022,Use after free in Windows DirectX allows an authorized attacker to elevate privileges locally.
+CVE-2026-142740,2026-12-08,2026-12-24,7.8,Windows Server 2019;Windows Server 2022,Heap-based buffer overflow in Windows Management Instrumentation allows an authorized attacker to elevate privileges locally.
+CVE-2026-142741,2026-12-08,2026-12-24,7.8,Windows Server 2019;Windows Server 2022,Buffer over-read in Windows DWM Core Library allows an authorized attacker to elevate privileges locally.
+CVE-2026-142745,2026-12-08,2026-12-24,7.5,Windows Server 2019;Windows Server 2022,Access of resource using incompatible type ('type confusion') in Windows SMB Client allows an unauthorized attacker to deny service over a network.
+CVE-2026-142746,2026-12-08,2026-12-24,5.5,Windows Server 2019;Windows Server 2022,Absolute path traversal in Windows Universal Plug and Play (UPnP) Device Host allows an authorized attacker to disclose information locally.
+CVE-2026-142747,2026-12-08,2026-12-24,8.1,Windows Server 2019;Windows Server 2022,Use after free in Windows DNS allows an unauthorized attacker to execute code over a network.
+CVE-2026-142759,2026-12-08,2026-12-24,8.0,SQL Server 2022,Improper neutralization of special elements used in an sql command ('sql injection') in SQL Server allows an authorized attacker to elevate privileges over a network.
+CVE-2026-142764,2026-12-08,2026-12-24,7.5,SQL Server 2022,Improper neutralization of special elements used in an sql command ('sql injection') in SQL Server allows an authorized attacker to elevate privileges over a network.
+CVE-2026-144354,2026-12-08,2026-12-24,8.8,SQL Server 2022,Stack-based buffer overflow in SQL Server allows an authorized attacker to execute code over a network.
+CVE-2026-144356,2026-12-08,2026-12-24,6.5,SQL Server 2022,Use of uninitialized resource in SQL Server allows an authorized attacker to disclose information over a network.
+CVE-2026-144363,2026-12-08,2026-12-23,7.0,Windows Server 2019;Windows Server 2022,Heap-based buffer overflow in VBScript allows an unauthorized attacker to execute code locally.
+CVE-2026-144364,2026-12-08,2026-12-23,6.5,Windows Server 2019;Windows Server 2022,Use of uninitialized resource in Windows Remote Desktop Services allows an authorized attacker to disclose information over a network.
+CVE-2026-144365,2026-12-08,2026-12-24,6.3,Windows Server 2019;Windows Server 2022,Use of uninitialized resource in Windows Hyper-V allows an authorized attacker to disclose information over a network.
+CVE-2026-144366,2026-12-08,2026-12-24,3.1,Windows Server 2019;Windows Server 2022,Use after free in Windows Hyper-V allows an authorized attacker to disclose information over a network.
+CVE-2026-144367,2026-12-08,2026-12-23,7.5,Windows Server 2019;Windows Server 2022,Heap-based buffer overflow in Windows Hyper-V allows an authorized attacker to elevate privileges locally.
 CVE-2026-144368,2026-12-08,2026-12-17,8.0,Windows Server 2019;Windows Server 2022,Use after free in Windows Hyper-V allows an authorized attacker to elevate privileges over a network.
 CVE-2026-144369,2026-12-08,2026-12-17,8.0,Windows Server 2019;Windows Server 2022,Use after free in Windows Hyper-V allows an authorized attacker to elevate privileges over a network.
 CVE-2026-144370,2026-12-08,2026-12-17,7.5,Windows Server 2019;Windows Server 2022,Concurrent execution using shared resource with improper synchronization ('race condition') in Windows Hyper-V allows an authorized attacker to execute code locally.
@@ -1277,7 +1372,11 @@ CVE-2026-145322,2026-12-08,2026-12-16,5.5,Windows Server 2019;Windows Server 202
 CVE-2026-145323,2026-12-08,2026-12-17,8.8,Windows Server 2022,Use after free in Windows Redirected Drive Buffering allows an unauthorized attacker to execute code over a network.
 CVE-2026-145324,2026-12-08,2026-12-17,7.5,Windows Server 2019;Windows Server 2022,Use after free in Windows Remote POS Driver allows an unauthorized attacker to execute code over an adjacent network.
 CVE-2026-145325,2026-12-08,2026-12-17,7.0,Windows Server 2019;Windows Server 2022,Use after free in Windows Link Layer Topology Discovery Protocol allows an authorized attacker to elevate privileges locally.
+CVE-2026-145326,2026-12-08,2026-12-23,7.8,Windows Server 2019;Windows Server 2022,Improper authorization in Windows Error Reporting allows an authorized attacker to elevate privileges locally.
+CVE-2026-145327,2026-12-08,2026-12-23,7.5,Windows Server 2019;Windows Server 2022,Out-of-bounds read in Windows Fax and Scan Service allows an unauthorized attacker to disclose information over a network.
 CVE-2026-145328,2026-12-08,2026-12-15,7.0,Windows Server 2022,Heap-based buffer overflow in Windows Secure Kernel Mode allows an authorized attacker to elevate privileges locally.
+CVE-2026-145329,2026-12-08,2026-12-23,6.8,Windows Server 2019;Windows Server 2022,Out-of-bounds read in Windows Fast FAT Driver allows an unauthorized attacker to elevate privileges with a physical attack.
+CVE-2026-145330,2026-12-08,2026-12-23,8.2,Windows Server 2019;Windows Server 2022,Use after free in Windows Hyper-V allows an authorized attacker to elevate privileges locally.
 CVE-2026-145696,2026-12-08,2026-12-17,5.5,Windows Server 2019;Windows Server 2022,Execution with unnecessary privileges in Windows Host Guardian Service allows an authorized attacker to perform tampering locally.
 CVE-2026-145697,2026-12-08,2026-12-17,5.5,Windows Server 2019;Windows Server 2022,Out-of-bounds read in Windows Storage allows an authorized attacker to disclose information locally.
 CVE-2026-145698,2026-12-08,2026-12-17,7.8,Windows Server 2019;Windows Server 2022,Use after free in Windows Update Stack allows an authorized attacker to elevate privileges locally.
@@ -1289,6 +1388,7 @@ CVE-2026-145705,2026-12-08,2026-12-21,7.5,Windows Server 2019;Windows Server 202
 CVE-2026-145707,2026-12-08,2026-12-15,7.0,Windows Server 2019;Windows Server 2022,Use after free in Windows Push Notifications allows an authorized attacker to elevate privileges locally.
 CVE-2026-145708,2026-12-08,2026-12-18,7.5,Windows Server 2022,Out-of-bounds write in Microsoft QUIC allows an unauthorized attacker to deny service over a network.
 CVE-2026-145709,2026-12-08,2026-12-15,8.8,Windows Server 2019;Windows Server 2022,Heap-based buffer overflow in Windows Fax and Scan Service allows an unauthorized attacker to execute code over an adjacent network.
+CVE-2026-145712,2026-12-15,2026-12-23,7.8,Windows Server 2019;Windows Server 2022,Out-of-bounds read in Windows Distributed File System (DFS) allows an authorized attacker to elevate privileges locally.
 CVE-2026-14661,2026-11-12,2026-12-07,8.1,PostgreSQL,"External control of file name in PostgreSQL dblink and CREATE/ALTER SUBSCRIPTION allows a user to achieve persistent denial of service, via appending invalid data to a chosen file. Specifically, the """
 CVE-2026-14662,2026-08-13,2026-08-29,8.8,PostgreSQL,"Integer wraparound in PostgreSQL tsvector and tsquery data type functions allows an unprivileged database user to cause the server to undersize an allocation and write out-of-bounds, via crafted large"
 CVE-2026-14663,2026-08-13,2026-08-29,6.5,PostgreSQL,"Cleartext storage in PostgreSQL pgcrypto disabled ciphers allows a user to recover cleartext, via direct observation of the faulty ciphertext. The OpenSSL version and OpenSSL configuration determine t"
