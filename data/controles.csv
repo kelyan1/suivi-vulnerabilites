@@ -1,13 +1,13 @@
 date_controle,famille,controle,valeur,maximum,unite,resultat
-2026-12-24,Fraîcheur,Âge des scores EPSS,0.0,2,jours,Conforme
-2026-12-24,Fraîcheur,Âge de la liste CISA KEV,0.0,1,jours,Conforme
-2026-12-24,Fraîcheur,Âge des données NVD,0.0,1,jours,Conforme
-2026-12-24,Complétude,Failles sans note CVSS,0.0,5,%,Conforme
-2026-12-24,Complétude,Failles suivies sans score EPSS,0.0,2,%,Conforme
-2026-12-24,Complétude,Serveurs manquants,0.0,0,lignes,Conforme
-2026-12-24,Unicité,Lignes en double,0.0,0,lignes,Conforme
-2026-12-24,Cohérence,Constats sans serveur ou sans faille,0.0,0,lignes,Conforme
-2026-12-24,Cohérence,Serveurs sans équipe,0.0,0,lignes,Conforme
-2026-12-24,Cohérence,Corrections datées avant la détection,0.0,0,lignes,Conforme
-2026-12-24,Cohérence,Notes CVSS hors de 0 à 10,0.0,0,lignes,Conforme
-2026-12-24,Volume,Variation du nombre de constats depuis le dernier passage,1.95,10,%,Conforme
+2026-12-25,Fraîcheur,Âge des scores EPSS,0.0,2,jours,Conforme
+2026-12-25,Fraîcheur,Âge de la liste CISA KEV,0.0,1,jours,Conforme
+2026-12-25,Fraîcheur,Âge des données NVD,0.0,1,jours,Conforme
+2026-12-25,Complétude,Failles sans note CVSS,0.0,5,%,Conforme
+2026-12-25,Complétude,Failles suivies sans score EPSS,0.0,2,%,Conforme
+2026-12-25,Complétude,Serveurs manquants,0.0,0,lignes,Conforme
+2026-12-25,Unicité,Lignes en double,0.0,0,lignes,Conforme
+2026-12-25,Cohérence,Constats sans serveur ou sans faille,0.0,0,lignes,Conforme
+2026-12-25,Cohérence,Serveurs sans équipe,0.0,0,lignes,Conforme
+2026-12-25,Cohérence,Corrections datées avant la détection,0.0,0,lignes,Conforme
+2026-12-25,Cohérence,Notes CVSS hors de 0 à 10,0.0,0,lignes,Conforme
+2026-12-25,Volume,Variation du nombre de constats depuis le dernier passage,0.0,10,%,Conforme

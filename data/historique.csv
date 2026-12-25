@@ -1,3 +1,4 @@
 date_arrete,failles_ouvertes,failles_en_retard,failles_exploitees_ouvertes,failles_prioritaires,serveurs_a_traiter,corrigees_30_jours,delai_moyen_jours,taux_respect,constats_total,controles_en_alerte
 2026-12-23,4597.0,1193.0,63.0,51.0,49.0,2709.0,40.45,0.7241,16644.0,0.0
 2026-12-24,4831.0,1171.0,58.0,47.0,46.0,2710.0,40.45,0.7255,16969.0,0.0
+2026-12-25,4728.0,1144.0,53.0,42.0,41.0,2713.0,40.48,0.7268,16969.0,0.0
