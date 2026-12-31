@@ -1215,7 +1215,7 @@ CVE-2026-133382,2026-12-08,2026-12-29,9.1,SQL Server 2022,Heap-based buffer over
 CVE-2026-133383,2026-12-08,2026-12-29,9.1,SQL Server 2022,Heap-based buffer overflow in SQL Server allows an authorized attacker to execute code over a network.
 CVE-2026-133384,2026-12-08,2026-12-29,8.8,SQL Server 2022,Heap-based buffer overflow in SQL Server allows an authorized attacker to elevate privileges over a network.
 CVE-2026-133385,2026-12-08,2026-12-29,6.5,SQL Server 2022,Out-of-bounds read in SQL Server allows an authorized attacker to disclose information over a network.
-CVE-2026-133386,2026-12-08,2026-12-29,9.8,SQL Server 2022,Heap-based buffer overflow in SQL Server allows an unauthorized attacker to execute code over a network.
+CVE-2026-133386,2026-12-08,2026-12-31,9.8,SQL Server 2022,Heap-based buffer overflow in SQL Server allows an unauthorized attacker to execute code over a network.
 CVE-2026-134071,2026-12-08,2026-12-17,8.8,SQL Server 2022,Improper neutralization of special elements used in an sql command ('sql injection') in SQL Server allows an authorized attacker to elevate privileges over a network.
 CVE-2026-134072,2026-12-08,2026-12-29,6.5,SQL Server 2022,Improper access control in SQL Server allows an authorized attacker to disclose information over a network.
 CVE-2026-134073,2026-12-08,2026-12-29,7.2,SQL Server 2022,Improper neutralization of special elements used in an sql command ('sql injection') in SQL Server allows an authorized attacker to elevate privileges over a network.
@@ -1239,8 +1239,8 @@ CVE-2026-134095,2026-12-08,2026-12-23,7.2,SQL Server 2022,Improper neutralizatio
 CVE-2026-134097,2026-12-08,2026-12-23,5.9,SQL Server 2022,Improper check for certificate revocation in SQL Server allows an unauthorized attacker to disclose information over a network.
 CVE-2026-134099,2026-12-08,2026-12-29,4.9,SQL Server 2022,Buffer over-read in SQL Server allows an authorized attacker to disclose information over a network.
 CVE-2026-134100,2026-12-08,2026-12-29,8.8,SQL Server 2022,Heap-based buffer overflow in SQL Server allows an authorized attacker to execute code over a network.
-CVE-2026-134101,2026-12-08,2026-12-29,6.5,SQL Server 2022,Improper authorization in SQL Server allows an authorized attacker to disclose information over a network.
-CVE-2026-134102,2026-12-08,2026-12-29,8.8,SQL Server 2022,Heap-based buffer overflow in SQL Server allows an authorized attacker to elevate privileges over a network.
+CVE-2026-134101,2026-12-08,2026-12-31,6.5,SQL Server 2022,Improper authorization in SQL Server allows an authorized attacker to disclose information over a network.
+CVE-2026-134102,2026-12-08,2026-12-31,8.8,SQL Server 2022,Heap-based buffer overflow in SQL Server allows an authorized attacker to elevate privileges over a network.
 CVE-2026-134103,2026-12-08,2026-12-29,8.8,SQL Server 2022,Heap-based buffer overflow in SQL Server allows an authorized attacker to execute code over a network.
 CVE-2026-134104,2026-12-08,2026-12-29,6.5,SQL Server 2022,Use of uninitialized resource in SQL Server allows an authorized attacker to disclose information over a network.
 CVE-2026-134105,2026-12-08,2026-12-29,7.8,SQL Server 2022,Deserialization of untrusted data in SQL Server allows an authorized attacker to elevate privileges locally.
